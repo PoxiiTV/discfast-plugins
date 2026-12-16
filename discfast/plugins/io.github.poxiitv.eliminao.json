@@ -9,7 +9,7 @@
   ],
   "repo": "https://github.com/PoxiiTV/discfast-plugins",
   "path": "packages/eliminao",
-  "rev": "b635ae6c22e770f0009bb90f25b44cb423ad7642",
+  "rev": "7fa097fefc4d5c1faed7a7802e26c0c971460dbb",
   "sha256": "01b505f6db38725917eeb22ed73bfff0ac7104fd360e651bbe9fe734ec30f40b",
   "category": "Chat",
   "tags": [
@@ -17,7 +17,7 @@
     "privacidad",
     "temporal"
   ],
-  "source": "https://github.com/PoxiiTV/discfast-plugins/tree/b635ae6c22e770f0009bb90f25b44cb423ad7642/packages/eliminao",
+  "source": "https://github.com/PoxiiTV/discfast-plugins/tree/7fa097fefc4d5c1faed7a7802e26c0c971460dbb/packages/eliminao",
   "license": "GPL-3.0-or-later",
   "changes": "Primera versión para DiscFast, portada de Eliminao 1.0.1 para Vencord.",
   "icon": "icons/io.github.poxiitv.eliminao.webp",
