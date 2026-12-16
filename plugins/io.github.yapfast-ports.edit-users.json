@@ -1,0 +1,107 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.edit-users",
+  "name": "Edit Users",
+  "version": "1.0.0",
+  "description": "Change how anyone looks to you alone: their name, name colour, avatar, banner and pronouns. Edit someone from their menu, or pick them on the plugin's page. Nobody else sees it. Yapfast's own friend nickname (person menu) covers friends in the DM and friends lists only; this changes anyone, wherever they are drawn. A port of BetterDiscord's EditUsers and Equicord's CustomUserColors.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/edit-users",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "91fa28819ac3fa8dc8d5d43664cdad117493235d507a80fef58847d570396747",
+  "category": "Appearance",
+  "tags": [
+    "people",
+    "local"
+  ],
+  "ported_from": [
+    {
+      "mod": "BetterDiscord",
+      "name": "EditUsers",
+      "url": "https://betterdiscord.app/plugin/EditUsers"
+    },
+    {
+      "mod": "Equicord",
+      "name": "CustomUserColors",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/customUserColors"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/edit-users",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.edit-users.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "dmList": {
+          "note": "impossible: no hook on the DM list's names. needs-host-API: DM list identity"
+        }
+      },
+      "BetterDiscord": {
+        "types.servers": "servers",
+        "types.dms": "dms",
+        "places.contextMenu": {
+          "note": "impossible: a plugin can't change names on native menus. needs-host-API: menu identity"
+        },
+        "places.chatTextarea": {
+          "note": "impossible: no hook on the composer's mention chips. needs-host-API: composer identity"
+        },
+        "places.reactions": {
+          "note": "impossible: no hook on the reactors list. needs-host-API: reactors list identity"
+        },
+        "places.voiceChat": "in_voice",
+        "places.typing": "in_typing",
+        "places.userPopout": "in_profile",
+        "places.userProfile": "in_profile",
+        "places.recentDms": {
+          "note": "impossible: no hook on notifications' names. needs-host-API: notification identity"
+        },
+        "places.dmsList": {
+          "note": "impossible: see Equicord dmList"
+        },
+        "places.dmHeader": {
+          "note": "impossible: no hook on the conversation header. needs-host-API: header identity"
+        },
+        "places.dmCalls": {
+          "note": "mapped: in_voice (the call's people)"
+        },
+        "places.friendList": {
+          "note": "impossible: no hook on the friends page. needs-host-API: friends page identity"
+        },
+        "places.inviteList": {
+          "note": "impossible: no hook on invite lists. needs-host-API: invite list identity"
+        },
+        "places.activity": {
+          "note": "impossible: no hook on the activity page. needs-host-API: activity page identity"
+        },
+        "places.userPanel": {
+          "note": "impossible: no hook on the DM side panel. needs-host-API: DM panel identity"
+        },
+        "places.autocompletes": {
+          "note": "impossible: no hook on mention suggestions. needs-host-API: suggestion identity"
+        },
+        "places.quickSwitcher": {
+          "note": "impossible: no hook on the switcher's names. needs-host-API: switcher identity"
+        },
+        "places.searchPopout": {
+          "note": "impossible: no hook on search suggestions. needs-host-API: search identity"
+        },
+        "places.userAccount": {
+          "note": "impossible: the account panel shows your own account; a plugin can't rename you there. needs-host-API: account panel identity"
+        },
+        "places.appTitle": {
+          "note": "dropped: the window title is Yapfast's (window.set_title exists but would fight Yapfast's own title)"
+        }
+      }
+    }
+  }
+}

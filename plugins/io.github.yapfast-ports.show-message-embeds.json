@@ -1,0 +1,51 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.show-message-embeds",
+  "name": "Show Message Embeds",
+  "version": "1.0.1",
+  "description": "Adds a message menu row that shows the embeds of the links in a message that have none (a suppressed or never-unfurled link), and one that hides a message's embeds for you. A port of Equicord's ShowMessageEmbeds.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/show-message-embeds",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "dffc3ca79f2241f08a21a4a95f63de92b224d2505f552abfa147daa507bb97b8",
+  "category": "Chat",
+  "tags": [
+    "messages",
+    "menus",
+    "embeds"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ShowMessageEmbeds",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/showMessageEmbeds"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/show-message-embeds",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.show-message-embeds.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "messages.filter",
+      "images.web",
+      "net.any"
+    ],
+    "network": [
+      "images-ext-1.discordapp.net",
+      "images-ext-2.discordapp.net"
+    ]
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "ShowMessageEmbeds"
+      ]
+    },
+    "settings": {}
+  }
+}

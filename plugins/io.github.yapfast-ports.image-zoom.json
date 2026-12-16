@@ -1,0 +1,89 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.image-zoom",
+  "name": "Image Zoom",
+  "version": "1.0.0",
+  "description": "Zoom pictures in Yapfast's viewer with the mouse wheel, the point under the pointer staying put, a drag to pan, a zoom speed, a most zoom and the wheel's direction. Another plugin that also sets one of these wins that one. A port of Vencord's ImageZoom (and Equicord's copy).",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/image-zoom",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "dd450bbdc3ce11c96aff781cc7c9954db3dc937700e2bf0495745f9fcb1f6b51",
+  "category": "Media",
+  "tags": [
+    "media",
+    "zoom",
+    "images"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ImageZoom",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/imageZoom"
+    },
+    {
+      "mod": "Equicord",
+      "name": "ImageZoom",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/imageZoom"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/image-zoom",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.image-zoom.webp",
+  "permissions": {
+    "capabilities": [
+      "ui.modify"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "ImageZoom"
+      ]
+    },
+    "settings": {
+      "Vencord": {
+        "invertScroll": "invert_scroll",
+        "zoomSpeed": "zoom_speed",
+        "saveZoomValues": {
+          "note": "not needed: the zoom settings are always kept; the lens has no wheel-changed values here"
+        },
+        "nearestNeighbour": {
+          "note": "impossible: the viewer is Yapfast's. needs-host-API: viewer interpolation"
+        },
+        "square": {
+          "note": "impossible: no lens, the viewer zooms the whole picture. needs-host-API: lens over a picture"
+        },
+        "zoom": {
+          "note": "mapped: max_zoom (the most the picture zooms in, 1 to 50 as the original's lens zoom)"
+        },
+        "size": {
+          "note": "impossible: no lens (see square)"
+        }
+      },
+      "Equicord": {
+        "invertScroll": "invert_scroll",
+        "zoomSpeed": "zoom_speed",
+        "saveZoomValues": {
+          "note": "not needed: see Vencord"
+        },
+        "nearestNeighbour": {
+          "note": "impossible: see Vencord"
+        },
+        "square": {
+          "note": "impossible: see Vencord"
+        },
+        "zoom": {
+          "note": "mapped: max_zoom"
+        },
+        "size": {
+          "note": "impossible: see Vencord"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.usrbg",
+  "name": "USRBG",
+  "version": "1.0.0",
+  "description": "Shows the free custom profile banners people set through USRBG. Each person is looked up once and remembered for a day. A port of Vencord's USRBG.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/usrbg",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "db7538d37ee58876deb253cbf8909b4594e3b157b5961a47c36ea972dfe30aee",
+  "category": "Appearance",
+  "tags": [
+    "profiles",
+    "banners"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "USRBG",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/usrbg"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/usrbg",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.usrbg.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "network",
+      "storage"
+    ],
+    "network": [
+      "usrbg.is-hardly.online"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "nitroFirst": {
+          "note": "dropped: a person's own Nitro banner isn't told apart from none; leftover (people.profile banner)"
+        },
+        "voiceBackground": {
+          "note": "impossible: the call tiles are Yapfast's. needs-host-API: voice tile background"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.better-blocked-users",
+  "name": "Better Blocked Users",
+  "version": "1.1.0",
+  "description": "Search the people you blocked, open their profile without a prompt, copy their names and unblock them, from the plugin's page; a run of blocked messages folds into one line. A port of Equicord's BetterBlockedUsers.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/better-blocked-users",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "15c935aec7b0ef5fc58a2f5837c72fadab26ea2ba50dceef207f9cddba975b75",
+  "category": "Utility",
+  "tags": [
+    "blocked",
+    "friends",
+    "search"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "BetterBlockedUsers",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/betterBlockedUsers"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/better-blocked-users",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.better-blocked-users.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "relationships.write",
+      "clipboard.write",
+      "storage",
+      "messages.filter",
+      "messages.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "BetterBlockedUsers"
+      ]
+    },
+    "settings": {}
+  }
+}

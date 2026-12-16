@@ -1,0 +1,56 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.jump-to",
+  "name": "Jump To",
+  "version": "1.0.0",
+  "description": "Jump to the first message of a conversation from a button in its header, and to the first or last message of a channel, thread, DM or group chat from its menu. A message's menu also jumps to the first or last message that person wrote in the conversation. A port of Vencord's JumpToTop and Equicord's JumpTo.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/jump-to",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "fa1a63ea553388f8125ab27f883c0e7e21f7300d8c2a09d2b37b82aa639acf3a",
+  "category": "Utility",
+  "tags": [
+    "utility",
+    "chat",
+    "navigation"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "JumpToTop",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/jumpToTop"
+    },
+    {
+      "mod": "Equicord",
+      "name": "JumpTo",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/jumpTo"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/jump-to",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.jump-to.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "messages.search",
+      "servers.read",
+      "keybinds"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "JumpToTop"
+      ],
+      "Equicord": [
+        "JumpTo",
+        "JumpToTop"
+      ]
+    }
+  }
+}

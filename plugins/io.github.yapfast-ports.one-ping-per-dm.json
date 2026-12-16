@@ -1,0 +1,73 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.one-ping-per-dm",
+  "name": "One Ping Per DM",
+  "version": "1.0.0",
+  "description": "After the first message of a DM you haven't read, the rest of that conversation's messages stay quiet (no sound, no pop-up) until you open it. Choose user DMs, group DMs or both, whether mentions and @everyone still ping, how long a conversation stays quiet, and people who always ping. A port of Vencord's and Equicord's OnePingPerDM.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/one-ping-per-dm",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "3f824bb29e3c563de543d4603e32ccafa0f864fb68908336447c67f46c531fee",
+  "category": "Notifications",
+  "tags": [
+    "notifications",
+    "dms",
+    "sounds"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "OnePingPerDM",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/onePingPerDM"
+    },
+    {
+      "mod": "Equicord",
+      "name": "OnePingPerDM",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/plugins/onePingPerDM"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/one-ping-per-dm",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.one-ping-per-dm.webp",
+  "permissions": {
+    "capabilities": [
+      "notifications.intercept",
+      "storage",
+      "servers.read",
+      "people.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "OnePingPerDM"
+      ],
+      "Equicord": [
+        "OnePingPerDM"
+      ]
+    },
+    "settings": {
+      "Vencord": {
+        "channelToAffect": "channel_to_affect",
+        "allowMentions": "allow_mentions",
+        "allowEveryone": "allow_everyone"
+      },
+      "Equicord": {
+        "channelToAffect": "channel_to_affect",
+        "allowMentions": "allow_mentions",
+        "allowEveryone": "allow_everyone",
+        "ignoreUsers": {
+          "note": "page: people whose pings always go through, picked by name on the plugin's page"
+        },
+        "alwaysPlaySound": {
+          "note": "impossible: a kept-back notification can't keep its sound. needs-host-API: notification_pre_show sound-only outcome"
+        }
+      }
+    }
+  }
+}

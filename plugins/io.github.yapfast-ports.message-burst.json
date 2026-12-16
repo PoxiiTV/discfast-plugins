@@ -1,0 +1,55 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.message-burst",
+  "name": "Message Burst",
+  "version": "1.0.0",
+  "description": "Sends a quick follow-up as an edit of your last message, when nobody has spoken in between. Heads up: it edits your messages without a click, so it asks to send on its own, and readers see the message grow. A port of Equicord's MessageBurst.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/message-burst",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "f58fda7066eceb6278e5178d0afb87ebecafcc6ed483caa328d872fde7c5581c",
+  "category": "Chat",
+  "tags": [
+    "composer",
+    "automation"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "MessageBurst",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/messageBurst"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/message-burst",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.message-burst.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "messages.read",
+      "messages.send",
+      "messages.send.background",
+      "servers.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "shouldMergeWithAttachment": "attachments",
+        "useSpace": {
+          "to": "separator",
+          "map": {
+            "True": "space",
+            "False": "newline"
+          },
+          "accept": "the on/off became newline, space or a blank line"
+        }
+      }
+    }
+  }
+}

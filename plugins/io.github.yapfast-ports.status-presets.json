@@ -1,0 +1,42 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.status-presets",
+  "name": "Status Presets",
+  "version": "1.0.0",
+  "description": "Remember your custom statuses and set them again with one click or a command: /status Lunch. Presets live in settings or are saved from a command, can carry an emoji and clear themselves after a while, and show as buttons on the plugin's page. A port of Equicord's StatusPresets and BetterDiscord's CustomStatusPresets.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/status-presets",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "05906a3df7adc1f75ad177ea826e246101d85b4934b831068575df4724f56545",
+  "category": "Social",
+  "tags": [
+    "status",
+    "profile"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "StatusPresets",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/statusPresets"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "CustomStatusPresets",
+      "url": "https://betterdiscord.app/plugin/CustomStatusPresets"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/status-presets",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.status-presets.webp",
+  "permissions": {
+    "capabilities": [
+      "presence.write",
+      "storage"
+    ],
+    "network": []
+  }
+}

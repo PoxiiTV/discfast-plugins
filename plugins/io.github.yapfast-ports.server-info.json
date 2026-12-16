@@ -1,0 +1,96 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.server-info",
+  "name": "Server Info",
+  "version": "1.0.1",
+  "description": "Adds Server Info to a server's menu and its header menu: a dialog with the server's icon and banner, owner, creation and join dates, boosts and level, members, channels, roles and features. Yapfast's own server card shows only the member and channel counts. Optionally the same facts go in a server's tooltip on the rail (Yapfast shows four lines, 200 characters in all). A port of Vencord's ServerInfo and BetterDiscord's ServerDetails.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/server-info",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "8313dc8bad206376e0d7d9b04c79d5ca5e8b3345144fdde85cd3bc8cb09aa008",
+  "category": "Servers",
+  "tags": [
+    "servers",
+    "menus",
+    "info"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ServerInfo",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/serverInfo"
+    },
+    {
+      "mod": "Equicord",
+      "name": "ServerInfo",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/serverInfo"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "ServerDetails",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/blob/3010da472dda22cf9744a13616a8e0b3f3a5afb2/Plugins/ServerDetails/ServerDetails.plugin.js"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/server-info",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.server-info.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "servers.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "ServerInfo"
+      ],
+      "Equicord": [
+        "ServerInfo"
+      ],
+      "BetterDiscord": [
+        "ServerDetails"
+      ]
+    },
+    "settings": {
+      "BetterDiscord": {
+        "settings.items.icon": "show_icon",
+        "settings.items.owner": "owner",
+        "settings.items.creationDate": "creation_date",
+        "settings.items.joinDate": "join_date",
+        "settings.items.members": "members",
+        "settings.items.channels": "channels",
+        "settings.items.roles": "roles",
+        "settings.items.boosts": "boosts",
+        "general.onlyShowOnShift": {
+          "note": "impossible: the rail tooltip is Yapfast's; a plugin fills it, not its trigger. needs-host-API: tooltip trigger"
+        },
+        "items.language": {
+          "note": "impossible: needs-host-API: servers.details preferred_locale"
+        },
+        "dates.tooltipDates": {
+          "note": "mapped: date_format and show_time"
+        },
+        "colors.tooltipColor": {
+          "note": "built in: the tooltip takes the theme's colours"
+        },
+        "amounts.tooltipDelay": {
+          "note": "impossible: Yapfast's tooltip timing. needs-host-API: tooltip trigger"
+        },
+        "amounts.tooltipWidth": {
+          "note": "impossible: Yapfast's tooltip size. needs-host-API: tooltip trigger"
+        }
+      },
+      "Equicord": {
+        "sorting": {
+          "note": "impossible: no Friends/Blocked/Ignored member tabs. needs-host-API: servers.members"
+        }
+      }
+    }
+  }
+}

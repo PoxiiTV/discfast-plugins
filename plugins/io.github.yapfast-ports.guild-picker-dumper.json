@@ -1,0 +1,39 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.guild-picker-dumper",
+  "name": "Guild Picker Dumper",
+  "version": "1.0.0",
+  "description": "A server's menu downloads its emoji, its stickers or both: as zip files or one file each, named as you choose, with a list of names and links if you like. Yapfast saves at most 768 KB a file and opens each save dialog on a click of yours, so a big server comes in several zip parts, a click each. A port of Equicord's GuildPickerDumper.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/guild-picker-dumper",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "1dff7d8db91ece82d2eca1c65ce22289c33d044607ad2cacf4f2e4b9b1e7be61",
+  "category": "Servers",
+  "tags": [
+    "emoji",
+    "stickers",
+    "download"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "GuildPickerDumper",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/guildPickerDumper"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/guild-picker-dumper",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.guild-picker-dumper.webp",
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "media.read",
+      "files.save"
+    ],
+    "network": []
+  }
+}

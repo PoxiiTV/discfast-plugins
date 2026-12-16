@@ -1,0 +1,43 @@
+{
+  "api": 1,
+  "id": "io.github.poxiitv.eliminao",
+  "name": "Eliminao",
+  "version": "1.0.1",
+  "description": "Mensajes temporales: lo que envías se borra solo cuando pasa el tiempo que eliges.",
+  "authors": [
+    "Poxi"
+  ],
+  "repo": "https://github.com/PoxiiTV/discfast-plugins",
+  "path": "packages/eliminao",
+  "rev": "b635ae6c22e770f0009bb90f25b44cb423ad7642",
+  "sha256": "01b505f6db38725917eeb22ed73bfff0ac7104fd360e651bbe9fe734ec30f40b",
+  "category": "Chat",
+  "tags": [
+    "mensajes",
+    "privacidad",
+    "temporal"
+  ],
+  "source": "https://github.com/PoxiiTV/discfast-plugins/tree/b635ae6c22e770f0009bb90f25b44cb423ad7642/packages/eliminao",
+  "license": "GPL-3.0-or-later",
+  "changes": "Primera versión para DiscFast, portada de Eliminao 1.0.1 para Vencord.",
+  "icon": "icons/io.github.poxiitv.eliminao.webp",
+  "permissions": {
+    "capabilities": [
+      "storage",
+      "messages.read",
+      "messages.intercept",
+      "messages.send",
+      "messages.send.background",
+      "servers.read",
+      "keybinds"
+    ],
+    "network": []
+  },
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "Eliminao",
+      "url": "https://github.com/PoxiiTV/Eliminao"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.shiki-codeblocks",
+  "name": "Shiki Codeblocks",
+  "version": "1.0.0",
+  "description": "Syntax colouring for code blocks in messages: keywords, strings, numbers, comments, types and function names for about thirty languages, coloured by your theme. A port of Vencord's ShikiCodeblocks.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/shiki-codeblocks",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "da750d24603c1da8c5df62a539f6aecd08be8cf8b04eba0768ed8c50fc20a28f",
+  "category": "Chat",
+  "tags": [
+    "code",
+    "appearance"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ShikiCodeblocks",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/shikiCodeblocks.desktop"
+    },
+    {
+      "mod": "Equicord",
+      "name": "ShikiCodeblocks",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/shikiCodeblocks.desktop"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/shiki-codeblocks",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.shiki-codeblocks.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "theme": {
+          "note": "impossible: Yapfast draws the code block itself and a plugin only colours the tokens; no theme or palette hook. needs-host-API: code block palette"
+        },
+        "customTheme": {
+          "note": "impossible: see theme"
+        },
+        "tryDiscordHighlighter": {
+          "note": "not needed: no Discord highlighter here (Yapfast's block)"
+        },
+        "useDevIcon": {
+          "note": "impossible: no slot on a code block for an icon. needs-host-API: code block header slot"
+        },
+        "bgOpacity": {
+          "note": "impossible: the block's ground is Yapfast's. needs-host-API: code block palette"
+        }
+      },
+      "Equicord": {
+        "ignoredLanguages": {
+          "to": "skip",
+          "accept": "starts as ansi, txt, text, plain: a block with an unknown language is otherwise coloured as C-like code"
+        },
+        "theme": {
+          "note": "impossible: see Vencord theme"
+        },
+        "customTheme": {
+          "note": "impossible: see Vencord theme"
+        },
+        "tryDiscordHighlighter": {
+          "note": "not needed: see Vencord"
+        },
+        "useDevIcon": {
+          "note": "impossible: see Vencord useDevIcon"
+        },
+        "bgOpacity": {
+          "note": "impossible: see Vencord bgOpacity"
+        },
+        "skip": {
+          "to": "skip",
+          "accept": "starts as ansi, txt, text, plain: a block with an unknown language is otherwise coloured as C-like code"
+        }
+      }
+    }
+  }
+}

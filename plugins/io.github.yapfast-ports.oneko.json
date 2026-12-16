@@ -1,0 +1,67 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.oneko",
+  "name": "Oneko",
+  "version": "1.0.1",
+  "description": "The classic Neko cat from oneko.js, 1:1: it runs after your pointer, startles, scratches, gets tired and falls asleep, with the original sprites at 10 frames a second. Pick from 66 cats, dogs and others, or your own sheet. Clicks go straight through it. A port of Vencord's oneko. Sprites: Neko by Masayuki Koba and oneko by Tatsuya Kato; Sakura and Tomoyo skins from Cardcaptor Sakura (CLAMP), drawn by Kiichiroh Mukose and Akihiro Kayama.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/oneko",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "956824b5b9338a6a204a31c43ebce3a55ec402e7aa55f9e44ea6bb23cb029b63",
+  "category": "Fun",
+  "tags": [
+    "overlay",
+    "cat"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "oneko",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/oneko"
+    },
+    {
+      "mod": "oneko.js (loaded by Vencord)",
+      "name": "oneko.js",
+      "url": "https://github.com/adryd325/oneko.js"
+    },
+    {
+      "mod": "oneko for X11",
+      "name": "oneko (Unix) 1.2.sakura.5: tora and dog bitmaps",
+      "url": "http://www.daidouji.com/oneko/"
+    },
+    {
+      "mod": "Spicetify",
+      "name": "spicetify-oneko (Maia, Vaporwave)",
+      "url": "https://github.com/kyrie25/spicetify-oneko"
+    },
+    {
+      "mod": "neko-ts",
+      "name": "neko-ts breeds",
+      "url": "https://github.com/ABSanthosh/neko-ts"
+    },
+    {
+      "mod": "lots-o-nekos",
+      "name": "oneko_db (lots-o-nekos)",
+      "url": "https://github.com/raynepaws/oneko_db"
+    },
+    {
+      "mod": "oneko for X11",
+      "name": "oneko 1.2.sakura.5: BSD daemon, Sakura, Tomoyo",
+      "url": "http://www.daidouji.com/oneko/"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/oneko",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.oneko.webp",
+  "permissions": {
+    "capabilities": [
+      "overlay",
+      "storage"
+    ],
+    "network": []
+  }
+}

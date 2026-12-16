@@ -1,0 +1,98 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.friends-page-sort",
+  "name": "Friends Page Sort",
+  "version": "1.0.0",
+  "description": "Sorts the friends page by name, status, friends since or mutual servers, shows since when you have been friends and the mutual servers on each row, and lets you favorite or hide friends. A port of BetterDiscord's BetterFriendList and Vencord's SortFriendRequests and Equicord's SortFriends. Yapfast's friends page already has the Online and All tabs, a search and Pending.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/friends-page-sort",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "0a97d91ce01fd26e9280d3fa832e776a911a8a705f6f68786a0fe2d5c11266a7",
+  "category": "Social",
+  "tags": [
+    "friends",
+    "menus",
+    "sort"
+  ],
+  "ported_from": [
+    {
+      "mod": "BetterDiscord",
+      "name": "BetterFriendList",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/blob/368d78c137e8d6b65eb035330146ab3c8edf8d55/Plugins/BetterFriendList/BetterFriendList.plugin.js"
+    },
+    {
+      "mod": "Vencord",
+      "name": "SortFriendRequests",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/sortFriendRequests"
+    },
+    {
+      "mod": "Equicord",
+      "name": "SortFriends",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/plugins/sortFriendRequests"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/friends-page-sort",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.friends-page-sort.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "relationships.read",
+      "servers.read",
+      "storage",
+      "ui.modify"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "BetterDiscord": [
+        "BetterFriendList"
+      ],
+      "Vencord": [
+        "SortFriendRequests"
+      ],
+      "Equicord": [
+        "SortFriends"
+      ]
+    },
+    "settings": {
+      "BetterDiscord": {
+        "settings.general.addFavorizedCategory": "add_favorized_category",
+        "settings.general.addHiddenCategory": "add_hidden_category",
+        "settings.general.addRelationshipDate": "add_relationship_date",
+        "settings.general.addMutualGuild": "add_mutual_guild",
+        "general.addTotalAmount": {
+          "note": "impossible: the friends page's tabs take no plugin text. needs-host-API: friends tab counts"
+        },
+        "general.addBlockedCategory": {
+          "note": "impossible: no plugin tabs on the friends page. needs-host-API: friends page tab"
+        },
+        "general.addIgnoredCategory": {
+          "note": "impossible: see general.addBlockedCategory"
+        },
+        "general.addSortOptions": {
+          "note": "mapped: sort_by and sort_reverse (the page has no clickable headers)"
+        },
+        "general.addMutualGuild": {
+          "to": "add_mutual_guild",
+          "accept": "off here: it costs one profile read per friend every few seconds"
+        }
+      },
+      "Vencord": {
+        "showDates": {
+          "note": "impossible: the Pending page takes no marks. needs-host-API: friend request row marks"
+        }
+      },
+      "Equicord": {
+        "showDates": {
+          "note": "impossible: see Vencord showDates"
+        }
+      }
+    }
+  }
+}

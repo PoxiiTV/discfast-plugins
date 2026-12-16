@@ -1,0 +1,37 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.talk-in-reverse",
+  "name": "Talk In Reverse",
+  "version": "1.0.1",
+  "description": "A composer switch that sends what you write backwards, by letter or by word, leaving code and links as written if you like. A port of Equicord's TalkInReverse.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/talk-in-reverse",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "f6288bf9b8de2aa3fc4700cbbea05813d4a7f201173e8ec6e7b5ea1c24a67962",
+  "category": "Fun",
+  "tags": [
+    "composer",
+    "fun"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "TalkInReverse",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/talkInReverse"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/talk-in-reverse",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.talk-in-reverse.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "keybinds"
+    ],
+    "network": []
+  }
+}

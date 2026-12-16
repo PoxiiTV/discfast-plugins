@@ -1,0 +1,60 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.hide-servers",
+  "name": "Hide Servers",
+  "version": "1.0.0",
+  "description": "Hide servers and folders from the server rail with a right click (Hide server, Hide folder). A Hidden servers button at the foot of the rail shows how many are hidden and brings them back one by one or all at once. A port of Equicord's HideServers and BetterDiscord's ServerHider.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/hide-servers",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "f6d889053675a589b5d9a528b7df7bda37e03f661b5949cc3ce7906c85e287c7",
+  "category": "Servers",
+  "tags": [
+    "servers",
+    "menus"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "HideServers",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/hideServers"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "ServerHider",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/blob/c561c50fadf8ce7e7862e6a090e48196f6069b9b/Plugins/ServerHider/ServerHider.plugin.js"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/hide-servers",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.hide-servers.webp",
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "storage",
+      "ui.modify"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "HideServers"
+      ],
+      "BetterDiscord": [
+        "ServerHider"
+      ]
+    },
+    "settings": {
+      "BetterDiscord": {
+        "general.onlyHideInStream": {
+          "note": "impossible: a plugin can't read streamer mode. needs-host-API: streamer mode state"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.channel-tabs",
+  "name": "Channel Tabs",
+  "version": "1.0.0",
+  "description": "Group the channels you visit in tabs over the conversation, like a browser: open a channel or DM in a new tab from its menu or the plus button, switch with a click or Ctrl+1 to 9, close with the X, a middle click or Ctrl+W, drag tabs into order, and keep a bookmark bar under them. Tabs come back at start as you left them, or as a set you saved. A port of ChannelTabs (Equicord, BetterDiscord).",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/channel-tabs",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "654e5475da2e67f1c979696d898cd5de85712676a894f5578cbb10da912b5f8e",
+  "category": "Appearance",
+  "tags": [
+    "tabs",
+    "navigation",
+    "channels",
+    "organisation"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ChannelTabs",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/channelTabs"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "ChannelTabs",
+      "url": "https://github.com/samfundev/BetterDiscordStuff/blob/a38bba78ddb961e7f1a8d98a99350dd420175584/Plugins/ChannelTabs/ChannelTabs.plugin.js"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/channel-tabs",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.channel-tabs.webp",
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "messages.read",
+      "ui.modify",
+      "keybinds",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "ChannelTabs"
+      ],
+      "BetterDiscord": [
+        "ChannelTabs"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "onStartup": "on_startup",
+        "showBookmarkBar": "show_bookmark_bar",
+        "bookmarkNotificationDot": "bookmark_notification_dot",
+        "widerTabsAndBookmarks": "wider_tabs_and_bookmarks",
+        "tabWidthScale": "tab_width_scale",
+        "switchToExistingTab": "switch_to_existing_tab",
+        "createNewTabIfNotExists": "create_new_tab_if_not_exists",
+        "enableRapidNavigation": "enable_rapid_navigation",
+        "rapidNavigationThreshold": "rapid_navigation_threshold",
+        "tabBarPosition": "tab_bar_position",
+        "enableNumberKeySwitching": "enable_number_key_switching",
+        "numberKeySwitchCount": "number_key_switch_count",
+        "enableCloseTabShortcut": "enable_close_tab_shortcut",
+        "enableNewTabShortcut": "enable_new_tab_shortcut",
+        "enableTabCycleShortcut": "enable_tab_cycle_shortcut",
+        "showTabNumbers": "show_tab_numbers",
+        "tabNumberPosition": "tab_number_position",
+        "compactAutoExpandSelected": "compact_auto_expand_selected",
+        "openInNewTabAutoSwitch": "open_in_new_tab_auto_switch",
+        "bookmarksIndependentFromTabs": "bookmarks_independent_from_tabs",
+        "openNewTabsInCompactMode": "open_new_tabs_in_compact_mode",
+        "oneTabPerServer": "one_tab_per_server",
+        "maxOpenTabs": "max_open_tabs",
+        "tabSet": {
+          "note": "the start set is saved from a tab menu row"
+        },
+        "bookmarks": {
+          "note": "kept in storage"
+        },
+        "showStatusIndicators": {
+          "note": "the strip has no presence dots"
+        },
+        "persistUnreadCountFallback": {
+          "note": "unread and mentions are read live"
+        },
+        "tabHeightScale": {
+          "note": "the strip is one height"
+        },
+        "renderAllTabs": {
+          "note": "no per-tab scroll cache"
+        },
+        "closeTabKeybind": {
+          "note": "Settings, Keybinds"
+        },
+        "newTabKeybind": {
+          "note": "Settings, Keybinds"
+        },
+        "cycleTabForwardKeybind": {
+          "note": "Settings, Keybinds"
+        },
+        "cycleTabBackwardKeybind": {
+          "note": "Settings, Keybinds"
+        },
+        "compactAutoExpandOnHover": {
+          "note": "compact tabs do not expand on hover"
+        },
+        "showResizeHandle": {
+          "note": "the width is a slider"
+        },
+        "newTabButtonBehavior": {
+          "note": "the plus is always after the tabs"
+        },
+        "animationHover": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "animationSelection": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "animationDragDrop": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "animationEnterExit": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "animationIconPop": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "animationCloseRotation": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "animationPlusPulse": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "animationMentionGlow": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "animationCompactExpand": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "animationSelectedBorder": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "animationSelectedBackground": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "animationTabShadows": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "animationTabPositioning": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "animationResizeHandle": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "animationQuestsActive": {
+          "note": "Yapfast's motion is the theme's"
+        }
+      },
+      "BetterDiscord": {
+        "settings.startupSettings.reopenLastChannel": {
+          "to": "on_startup",
+          "accept": "remember = on"
+        },
+        "settings.generalAppearance.showTabBar": {
+          "to": "show_tab_bar",
+          "accept": "on by default here, as the original's settings panel shows them on; the reader sees its defaults as off"
+        },
+        "settings.generalAppearance.showFavBar": {
+          "to": "show_bookmark_bar",
+          "accept": "on by default here, as the original's settings panel shows them on; the reader sees its defaults as off"
+        },
+        "settings.generalAppearance.compactStyle": {
+          "to": "open_new_tabs_in_compact_mode",
+          "accept": "compact tabs"
+        },
+        "settings.generalAppearance.tabWidthMin": {
+          "to": "tab_width_scale",
+          "accept": "a percent, not pixels"
+        },
+        "settings.behavior.alwaysFocusNewTabs": {
+          "to": "always_focus_new_tabs",
+          "accept": "on by default here, as the original's settings panel shows them on; the reader sees its defaults as off"
+        },
+        "settings.badgeVisibilityFavorites.showFavUnreadBadges": {
+          "to": "bookmark_notification_dot",
+          "accept": "on by default here, as the original's settings panel shows them on; the reader sees its defaults as off"
+        },
+        "settings.badgeVisibilityFavorites.showFavMentionBadges": {
+          "to": "show_fav_mention_badges",
+          "accept": "on by default here, as the original's settings panel shows them on; the reader sees its defaults as off"
+        },
+        "settings.badgeVisibilityTabs.showTabUnreadBadges": {
+          "to": "show_tab_unread_badges",
+          "accept": "on by default here, as the original's settings panel shows them on; the reader sees its defaults as off"
+        },
+        "settings.badgeVisibilityTabs.showTabMentionBadges": {
+          "to": "show_tab_mention_badges",
+          "accept": "on by default here, as the original's settings panel shows them on; the reader sees its defaults as off"
+        },
+        "settings.badgeVisibilityActiveTabs.showActiveTabUnreadBadges": {
+          "to": "show_active_tab_unread_badges",
+          "accept": "on by default here, as the original's settings panel shows them on; the reader sees its defaults as off"
+        },
+        "settings.badgeVisibilityActiveTabs.showActiveTabMentionBadges": {
+          "to": "show_active_tab_mention_badges",
+          "accept": "on by default here, as the original's settings panel shows them on; the reader sees its defaults as off"
+        },
+        "settings.generalAppearance.showQuickSettings": {
+          "note": "not in Yapfast"
+        },
+        "settings.generalAppearance.showNavButtons": {
+          "note": "not in Yapfast"
+        },
+        "settings.generalAppearance.wrapTabs": {
+          "note": "not in Yapfast"
+        },
+        "settings.generalAppearance.privacyMode": {
+          "note": "not in Yapfast"
+        },
+        "settings.generalAppearance.radialStatusMode": {
+          "note": "not in Yapfast"
+        },
+        "settings.behavior.useStandardNav": {
+          "note": "not in Yapfast"
+        },
+        "settings.badgeVisibilityFavorites.showFavTypingBadge": {
+          "note": "not in Yapfast"
+        },
+        "settings.badgeVisibilityFavorites.showEmptyFavBadges": {
+          "note": "not in Yapfast"
+        },
+        "settings.badgeVisibilityFavoriteGroups.showFavGroupUnreadBadges": {
+          "note": "not in Yapfast"
+        },
+        "settings.badgeVisibilityFavoriteGroups.showFavGroupMentionBadges": {
+          "note": "not in Yapfast"
+        },
+        "settings.badgeVisibilityFavoriteGroups.showFavGroupTypingBadge": {
+          "note": "not in Yapfast"
+        },
+        "settings.badgeVisibilityFavoriteGroups.showEmptyGroupFavBadges": {
+          "note": "not in Yapfast"
+        },
+        "settings.badgeVisibilityTabs.showTabTypingBadge": {
+          "note": "not in Yapfast"
+        },
+        "settings.badgeVisibilityTabs.showEmptyTabBadges": {
+          "note": "not in Yapfast"
+        },
+        "settings.badgeVisibilityActiveTabs.showActiveTabTypingBadge": {
+          "note": "not in Yapfast"
+        },
+        "settings.badgeVisibilityActiveTabs.showEmptyActiveTabBadges": {
+          "note": "not in Yapfast"
+        }
+      }
+    }
+  }
+}

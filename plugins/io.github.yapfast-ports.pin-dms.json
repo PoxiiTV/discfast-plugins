@@ -1,0 +1,83 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.pin-dms",
+  "name": "Pin DMs",
+  "version": "1.1.2",
+  "description": "Pin direct messages and group chats into named, coloured categories at the top of your DM list. Right-click a DM and choose Pin DM to pin it, move it, or start a category; each pinned DM carries its category as a badge, with an Unpin button under the pointer, and a category can fold down to its first DM. Order a category by the last message or by hand, fold the other DMs away, and manage everything on the plugin's page. A port of PinDMs (Vencord, Equicord, BetterDiscord).",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/pin-dms",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "236da0f95f7b47d80e6850161fee28a677b30f9d0079d38e393e4b775cbb620f",
+  "category": "Appearance",
+  "tags": [
+    "dms",
+    "organisation",
+    "menus"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "PinDMs",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/pinDms"
+    },
+    {
+      "mod": "Equicord",
+      "name": "PinDMs",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/plugins/pinDms"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "PinDMs",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/tree/2c2b9cde5a745efcca3d40dae4a6dd644d8ef391/Plugins/PinDMs"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/pin-dms",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.pin-dms.webp",
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "messages.read",
+      "channels.decorate",
+      "ui.modify",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "pinOrder": {
+          "to": "pin_order",
+          "how": "map",
+          "map": {
+            "0": "last_message",
+            "1": "custom"
+          }
+        },
+        "canCollapseDmSection": "can_collapse_dm_section",
+        "dmSectionCollapsed": "dm_section_collapsed"
+      },
+      "Equicord": "Vencord",
+      "BetterDiscord": {
+        "settings.general.unreadAmount": "unread_amount",
+        "settings.general.channelAmount": "channel_amount"
+      }
+    },
+    "names": {
+      "Vencord": [
+        "PinDMs"
+      ],
+      "Equicord": [
+        "PinDMs"
+      ],
+      "BetterDiscord": [
+        "PinDMs"
+      ]
+    }
+  }
+}

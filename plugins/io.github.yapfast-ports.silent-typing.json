@@ -1,0 +1,52 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.silent-typing",
+  "name": "Silent Typing",
+  "version": "1.0.0",
+  "description": "Hides that you are typing: the \"is typing...\" line never goes out. Everywhere, or only in the servers, channels and DMs you pick (or everywhere except them), with a button beside the composer, menu rows, commands and keybinds to hide or show it on the go, and exceptions for a while after you send a message and for the call you are in. A port of Vencord's and Equicord's SilentTyping and BetterDiscord's InvisibleTyping.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/silent-typing",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "00719b4bc92bfb9425da1ca05999e81c2004bd223963fd4c1dbec82233a4caa5",
+  "category": "Privacy",
+  "tags": [
+    "privacy",
+    "typing",
+    "composer"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "SilentTyping",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/silentTyping"
+    },
+    {
+      "mod": "Equicord",
+      "name": "SilentTyping",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/silentTyping"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "InvisibleTyping",
+      "url": "https://github.com/Strencher/BetterDiscordStuff/blob/master/InvisibleTyping/InvisibleTyping.plugin.js"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/silent-typing",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.silent-typing.webp",
+  "permissions": {
+    "capabilities": [
+      "typing.intercept",
+      "messages.intercept",
+      "voice.read",
+      "servers.read",
+      "keybinds",
+      "storage"
+    ],
+    "network": []
+  }
+}

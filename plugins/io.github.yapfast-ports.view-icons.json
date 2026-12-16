@@ -1,0 +1,79 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.view-icons",
+  "name": "View Icons",
+  "version": "1.0.0",
+  "description": "View avatar, View server avatar and View banner rows on a person's menu and View icon on a server's: each opens the picture in a window, with a button for the full-size file and one to copy its link. Choose the file format and size, whether a row opens a window, the browser or just copies the link, and whether a banner's colour shows with it. A port of Vencord's and Equicord's ViewIcons and BetterDiscord's ViewProfilePicture.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/view-icons",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "2e484655e5a0d1309374d69215527523c04e35eb32b4d31494d913d058df083d",
+  "category": "Profile",
+  "tags": [
+    "avatars",
+    "banners",
+    "images",
+    "menus"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ViewIcons",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/viewIcons"
+    },
+    {
+      "mod": "Equicord",
+      "name": "ViewIcons",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/viewIcons"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "ViewProfilePicture",
+      "url": "https://github.com/Skamt/BDAddons/tree/main/ViewProfilePicture"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/view-icons",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.view-icons.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "servers.read",
+      "clipboard.write",
+      "open.app"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "format": "format",
+        "imgSize": {
+          "to": "size",
+          "accept": "a select of Discord's sizes instead of a typed number; 1024 is the original's choice"
+        }
+      },
+      "Equicord": {
+        "format": "format",
+        "imgSize": {
+          "to": "size",
+          "accept": "see Vencord"
+        }
+      },
+      "BetterDiscord": {
+        "bannerColor": {
+          "to": "banner_colour",
+          "how": "map",
+          "map": {
+            "true": "always",
+            "false": "no_banner"
+          }
+        }
+      }
+    }
+  }
+}

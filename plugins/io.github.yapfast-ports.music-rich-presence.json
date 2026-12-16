@@ -1,0 +1,108 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.music-rich-presence",
+  "name": "Music Rich Presence",
+  "version": "1.0.1",
+  "description": "Shows the song you're scrobbling to Last.fm, ListenBrainz or a ListenBrainz-compatible server as an activity on your profile, with its cover, album and buttons. Looks for a new song every 16 seconds, as Vencord's does and nothing while it is hidden. A port of Vencord and Equicord's MusicRichPresence and BetterDiscord's LastFMRichPresence.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/music-rich-presence",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "ed4ed66b4fd21cf0b7453ccea04886ad48b1b33a0ae3fa01173a711f48ab2ea2",
+  "category": "Music",
+  "tags": [
+    "activity",
+    "presence",
+    "lastfm",
+    "listenbrainz",
+    "scrobbler"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "MusicRichPresence",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/musicRichPresence"
+    },
+    {
+      "mod": "Equicord",
+      "name": "MusicRichPresence",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/musicRichPresence"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "LastFMRichPresence",
+      "url": "https://betterdiscord.app/plugin/LastFMRichPresence"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/music-rich-presence",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.music-rich-presence.webp",
+  "permissions": {
+    "capabilities": [
+      "activity.set",
+      "activity.read",
+      "spotify.control",
+      "network",
+      "images.web",
+      "open.app"
+    ],
+    "network": [
+      "ws.audioscrobbler.com",
+      "www.last.fm",
+      "lastfm.freetls.fastly.net",
+      "api.listenbrainz.org",
+      "musicbrainz.org",
+      "coverartarchive.org",
+      "*.archive.org",
+      "i.ytimg.com",
+      "api-v2.soundcloud.com"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "clickableLinks": {
+          "note": "impossible: needs-host-API: activity.set details_url, state_url and large_url"
+        },
+        "statusDisplayType": {
+          "note": "impossible: needs-host-API: activity.set status_display_type"
+        },
+        "nameFormat": {
+          "to": "name_format",
+          "map": {
+            "NameFormat.StatusName": "status_name",
+            "NameFormat.ServiceName": "service_name",
+            "NameFormat.ArtistFirst": "artist_first",
+            "NameFormat.SongFirst": "song_first",
+            "NameFormat.ArtistOnly": "artist",
+            "NameFormat.SongOnly": "song",
+            "NameFormat.AlbumName": "album"
+          }
+        }
+      },
+      "Equicord": {
+        "clickableLinks": {
+          "note": "impossible: see Vencord"
+        },
+        "statusDisplayType": {
+          "note": "impossible: see Vencord"
+        },
+        "nameFormat": {
+          "to": "name_format",
+          "map": {
+            "NameFormat.StatusName": "status_name",
+            "NameFormat.ServiceName": "service_name",
+            "NameFormat.ArtistFirst": "artist_first",
+            "NameFormat.SongFirst": "song_first",
+            "NameFormat.ArtistOnly": "artist",
+            "NameFormat.SongOnly": "song",
+            "NameFormat.AlbumName": "album"
+          }
+        }
+      }
+    }
+  }
+}

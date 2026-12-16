@@ -1,0 +1,62 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.dearrow",
+  "name": "DeArrow",
+  "version": "1.0.0",
+  "description": "Shows the crowd-sourced DeArrow title and thumbnail under messages that link to a YouTube video, in place of the clickbait ones. A port of Vencord's Dearrow.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/dearrow",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "bc885c0b3cad1dfc037b6f5d9821cb510262bd33e892e060a9bd49ff80b9e666",
+  "category": "Media",
+  "tags": [
+    "youtube",
+    "embeds"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "Dearrow",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/dearrow"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/dearrow",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.dearrow.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "network",
+      "storage",
+      "images.web"
+    ],
+    "network": [
+      "sponsor.ajay.app",
+      "dearrow-thumb.ajay.app"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "hideButton": "hide_button",
+        "replaceElements": {
+          "to": "replace_elements",
+          "map": {
+            "ReplaceElements.ReplaceAllElements": "all",
+            "ReplaceElements.ReplaceTitlesOnly": "titles",
+            "ReplaceElements.ReplaceThumbnailsOnly": "thumbnails",
+            "0": "all",
+            "1": "titles",
+            "2": "thumbnails"
+          }
+        },
+        "dearrowByDefault": "dearrow_by_default"
+      },
+      "Equicord": "Vencord"
+    }
+  }
+}

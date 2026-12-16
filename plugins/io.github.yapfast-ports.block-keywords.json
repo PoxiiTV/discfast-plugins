@@ -1,0 +1,69 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.block-keywords",
+  "name": "Block Keywords",
+  "version": "1.0.0",
+  "description": "Blocks messages containing specific user-defined keywords, as if the user sending them was blocked. Words can be plain or regular expressions, and the Regex Helper on the plugin's page tests them against a sample. Heads up: a message that is hidden here can still be read by anyone in the conversation, and a pattern that matches too much hides too much. A port of Equicord's BlockKeywords and BetterDiscord's ChatFilter. Similar: Content Warning (covers the words instead of hiding the message).",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/block-keywords",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "d081a798cfb1f78b72665c5c6904ac7f6891dba33d96c7f88947950331fa5e9c",
+  "category": "Chat",
+  "tags": [
+    "messages",
+    "filter"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "BlockKeywords",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/blockKeywords"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "ChatFilter",
+      "url": "https://betterdiscord.app/plugin/ChatFilter"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/block-keywords",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.block-keywords.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "messages.filter"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "ignoreBlockedMessages": {
+          "note": "impossible: a plugin can't keep messages out of the new messages bar or unread counts. needs-host-API: unread exclusion"
+        }
+      },
+      "BetterDiscord": {
+        "replaces.blocked": {
+          "note": "impossible: a hidden row leaves nothing in its place; replacing text needs a replace-text decoration. needs-host-API: replace-text decoration"
+        },
+        "replaces.censored": {
+          "note": "impossible: see replaces.blocked"
+        },
+        "general.addContextMenu": {
+          "note": "impossible: adding the selected word needs the timeline's selection. needs-host-API: timeline selection text"
+        },
+        "general.targetMessages": {
+          "note": "mapped: messages are always checked (the plugin's one job)"
+        },
+        "general.targetStatuses": {
+          "note": "impossible: no hook on custom statuses. needs-host-API: custom status decoration"
+        },
+        "general.targetOwn": "own"
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.better-sessions",
+  "name": "Better Sessions",
+  "version": "1.0.1",
+  "description": "Your signed-in devices with their exact last-used time, your own name for each, a NEW mark on ones you haven't seen, and a notification when a new device signs in to your account, checked at start and, if you want, every few minutes. A port of Vencord's and Equicord's BetterSessions. It only reads the list; it never signs a device out.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/better-sessions",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "fb00bd0c5f1620670c637671f9b21b10f629f87568f4cbd4c40030d17c4241a6",
+  "category": "Notifications",
+  "tags": [
+    "sessions",
+    "devices",
+    "security",
+    "notifications"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "BetterSessions",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/betterSessions"
+    },
+    {
+      "mod": "Equicord",
+      "name": "BetterSessions",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/betterSessions"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/better-sessions",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.better-sessions.webp",
+  "permissions": {
+    "capabilities": [
+      "account.sessions",
+      "storage",
+      "notifications"
+    ],
+    "network": []
+  }
+}

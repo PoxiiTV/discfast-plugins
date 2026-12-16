@@ -1,0 +1,52 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.server-list-indicators",
+  "name": "Server List Indicators",
+  "version": "1.0.0",
+  "description": "Adds an online friend count and a server count to the server list: a button each at the rail's foot with the number in its pill and the words in its tooltip (\"12 online\", \"34 servers\"). Choose which show, which statuses count as online, and how often the count is read. A port of Vencord's ServerListIndicators.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/server-list-indicators",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "a5b9f9aea6a3599682b1a7a909062d38c14fb51d333c946af653ef4415679cf1",
+  "category": "Servers",
+  "tags": [
+    "servers",
+    "friends",
+    "rail"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ServerListIndicators",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/serverListIndicators"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/server-list-indicators",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.server-list-indicators.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "servers.read",
+      "ui.modify"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "ServerListIndicators"
+      ]
+    },
+    "settings": {
+      "Vencord": {
+        "mode": "mode"
+      },
+      "Equicord": "Vencord"
+    }
+  }
+}

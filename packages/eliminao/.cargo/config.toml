@@ -1,0 +1,12 @@
+# El plugin solo corre como WebAssembly: es lo que hace un `cargo build` a secas.
+[build]
+target = "wasm32-unknown-unknown"
+
+# Un módulo se compila una vez y sus páginas cuentan contra la memoria mientras
+# vive la instancia: el tamaño importa más que el último punto de velocidad.
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

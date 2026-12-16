@@ -1,0 +1,77 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.bypass-status",
+  "name": "Bypass Status",
+  "version": "1.0.0",
+  "description": "Lets chosen people, servers, channels and group chats still notify you while your status is Do Not Disturb: pick them by name or from their right-click menu, choose whether a server needs a mention to get through, and whether the people you pick also break through in servers. A port of Equicord's BypassStatus and BetterDiscord's PriorityDM.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/bypass-status",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "e69a1b85b33cb5fef1a6c1046c5f25d842aa0bcaf669beb8e311ec22a3e5b399",
+  "category": "Notifications",
+  "tags": [
+    "notifications",
+    "people",
+    "status"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "BypassStatus",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/bypassStatus"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "PriorityDM",
+      "url": "https://github.com/Snusene/BetterDiscordPlugins/blob/a60205b18f394a2a2bf664194ab251532369dfc3/PriorityDM/PriorityDM.plugin.js"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/bypass-status",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.bypass-status.webp",
+  "permissions": {
+    "capabilities": [
+      "notifications.intercept",
+      "storage",
+      "servers.read",
+      "people.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "BypassStatus"
+      ],
+      "BetterDiscord": [
+        "PriorityDM"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "guilds": {
+          "note": "page: servers picked by name on the plugin's page"
+        },
+        "channels": {
+          "note": "page: channels and group chats picked by name on the plugin's page"
+        },
+        "users": {
+          "note": "page: people picked by name on the plugin's page"
+        },
+        "allowOutsideOfDms": "people_in_servers",
+        "notificationSound": "play_sound",
+        "respectSilentPings": "respect_silent",
+        "statusToUse": "status_to_use"
+      },
+      "BetterDiscord": {
+        "overrideStreamerMode": {
+          "note": "impossible: a plugin can't read streamer mode. needs-host-API: streamer mode state"
+        }
+      }
+    }
+  }
+}

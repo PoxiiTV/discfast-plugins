@@ -1,0 +1,93 @@
+{
+  "api": 1,
+  "id": "io.github.poxiitv.eliminao",
+  "name": "Eliminao",
+  "version": "1.0.1",
+  "description": "Mensajes temporales: lo que envías se borra solo cuando pasa el tiempo que eliges.",
+  "authors": ["Poxi"],
+  "license": "GPL-3.0-or-later",
+  "wasm": "plugin.wasm",
+  "limits": { "memory_pages": 64 },
+  "activation": {
+    "on": [
+      "startup",
+      "decorate",
+      "menu",
+      "event:message_create",
+      "event:message_delete",
+      "event:room_selected"
+    ]
+  },
+  "permissions": {
+    "capabilities": [
+      "storage",
+      "messages.read",
+      "messages.intercept",
+      "messages.send",
+      "messages.send.background",
+      "servers.read",
+      "keybinds"
+    ]
+  },
+  "menus": [
+    {
+      "target": "message",
+      "label": "Borrar dentro de…",
+      "icon": "clock",
+      "action": "schedule",
+      "when": { "network": "discord", "own": true }
+    },
+    {
+      "target": "message",
+      "label": "Cancelar borrado",
+      "icon": "close",
+      "action": "cancel",
+      "when": { "network": "discord", "own": true }
+    },
+    {
+      "target": "message",
+      "label": "Borrar ya",
+      "icon": "trash",
+      "action": "delete",
+      "when": { "network": "discord", "own": true }
+    }
+  ],
+  "keybinds": [
+    {
+      "action": "toggle",
+      "label": "Activar/desactivar el modo temporal",
+      "default": "Alt+T",
+      "scope": "window"
+    }
+  ],
+  "settings": [
+    {
+      "key": "presets",
+      "type": "string",
+      "label": "Tiempos rápidos",
+      "description": "Los tiempos del panel del reloj, separados por comas (ej. 10s, 1m, 2h30m)",
+      "default": "30s, 5m, 1h, 1d"
+    },
+    {
+      "key": "prefix",
+      "type": "string",
+      "label": "Prefijo",
+      "description": "Para darle tiempo a un solo mensaje: \"!t 30s hola\" (\"!t off hola\" para no borrarlo). Vacío = desactivado",
+      "default": "!t"
+    },
+    {
+      "key": "countdown",
+      "type": "bool",
+      "label": "Mostrar la cuenta atrás",
+      "description": "Una línea discreta bajo tus mensajes temporales con lo que les queda",
+      "default": true
+    },
+    {
+      "key": "notify",
+      "type": "bool",
+      "label": "Avisar al borrar",
+      "description": "Mostrar un aviso cada vez que se elimina un mensaje",
+      "default": false
+    }
+  ]
+}

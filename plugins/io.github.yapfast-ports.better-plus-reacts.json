@@ -1,0 +1,40 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.better-plus-reacts",
+  "name": "Better Plus Reacts",
+  "version": "1.0.0",
+  "description": "Type +:emoji: to react to the last message, ++:emoji: to the one before it, and so on, instead of sending a message. A port of Equicord's BetterPlusReacts.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/better-plus-reacts",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "905fae6a4737cc101264f2aca690dffcda888332fc869c1f4894ffdba779a734",
+  "category": "Chat",
+  "tags": [
+    "reactions",
+    "composer"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "BetterPlusReacts",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/betterPlusReacts"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/better-plus-reacts",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.better-plus-reacts.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "messages.read",
+      "messages.send",
+      "messages.send.background",
+      "servers.read"
+    ],
+    "network": []
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.zip-preview",
+  "name": "Zip Preview",
+  "version": "1.0.0",
+  "description": "A menu row on messages with a ZIP, JAR, APK, EPUB or Office file that lists what is inside it, folder by folder with sizes, without downloading it; click a file to read it as text and copy it. It reads the table of contents, and unpacks only the one file you open (up to 64 KB). A port of Equicord's ZipPreview.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/zip-preview",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "427eee93c415588adc4a7eab8e6e9d13de0abc866be2e52a72a39dc0177d40e3",
+  "category": "Utility",
+  "tags": [
+    "files",
+    "attachments"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ZipPreview",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/zipPreview"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/zip-preview",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.zip-preview.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "media.read",
+      "servers.read",
+      "clipboard.write"
+    ],
+    "network": []
+  }
+}

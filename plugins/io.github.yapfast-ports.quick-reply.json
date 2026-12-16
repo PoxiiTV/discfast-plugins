@@ -1,0 +1,60 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.quick-reply",
+  "name": "Quick Reply",
+  "version": "1.0.1",
+  "description": "Step through the open conversation's messages with keys to reply to them or edit your own, one keypress at a time, without the mouse. Bind the four keys in Settings > Keybinds. A port of Vencord's and Equicord's QuickReply.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/quick-reply",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "e53ffa44024947fa24778c1284172b8eedbdbcc95fabadac036119e7fd3fcc3e",
+  "category": "Chat",
+  "tags": [
+    "shortcuts",
+    "composer"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "QuickReply",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/quickReply"
+    },
+    {
+      "mod": "Equicord",
+      "name": "QuickReply",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/quickReply"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/quick-reply",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.quick-reply.webp",
+  "permissions": {
+    "capabilities": [
+      "keybinds",
+      "messages.read",
+      "people.read",
+      "servers.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "shouldMention": {
+          "note": "impossible: discord.start_reply takes no mention choice. needs-host-API: discord.start_reply ping option"
+        },
+        "ignoreBlockedAndIgnored": "ignore_blocked"
+      },
+      "Equicord": {
+        "shouldMention": {
+          "note": "impossible: see Vencord"
+        },
+        "ignoreBlockedAndIgnored": "ignore_blocked"
+      }
+    }
+  }
+}

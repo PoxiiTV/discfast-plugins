@@ -1,0 +1,20 @@
+[package]
+name = "eliminao"
+version = "1.0.1"
+edition = "2024"
+rust-version = "1.85"
+description = "Mensajes temporales: lo que envías se borra solo cuando pasa el tiempo que eliges."
+license = "GPL-3.0-or-later"
+authors = ["Poxi"]
+publish = false
+
+[lib]
+# cdylib es el módulo WebAssembly; rlib deja correr los tests de `logic` en el PC.
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+yapfast-pdk = { path = "../../pdk" }
+serde = { version = "1", features = ["derive"] }
+
+# Se compila por su cuenta, fuera de cualquier workspace.
+[workspace]

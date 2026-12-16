@@ -1,0 +1,51 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.save-favorite-gifs",
+  "name": "Save Favorite GIFs",
+  "version": "1.0.0",
+  "description": "Saves your favourite GIFs to a file you choose: every one, or only the ones that still load, as a text list, JSON, CSV, Markdown or an HTML page to look through. /savegifs and /saveworkinggifs, or the buttons on its settings page. A port of Equicord's SaveFavoriteGIFs.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/save-favorite-gifs",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "addda804203ec1141e662c899c4fbe7748929804385aab8f89071d2128c58850",
+  "category": "Utility",
+  "tags": [
+    "gifs",
+    "export"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "SaveFavoriteGIFs",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/saveFavoriteGIFs"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/save-favorite-gifs",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.save-favorite-gifs.webp",
+  "permissions": {
+    "capabilities": [
+      "media.read",
+      "files.save",
+      "network"
+    ],
+    "network": [
+      "*.tenor.com",
+      "*.giphy.com",
+      "*.imgur.com"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "showToolboxButton": {
+          "note": "impossible: no toolbox; the command and the page do it. needs-host-API: a toolbox"
+        }
+      }
+    }
+  }
+}

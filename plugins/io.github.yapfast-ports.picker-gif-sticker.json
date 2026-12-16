@@ -1,0 +1,78 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.picker-gif-sticker",
+  "name": "Picker: GIFs and Stickers",
+  "version": "1.0.0",
+  "description": "Picking a GIF or a sticker puts its link in the message box instead of sending it at once, and the GIF tab opens on your favourites. Each of the three has its own switch. Another plugin that also sets one of these wins that one. A port of Vencord's GifPaste, StickerPaste and BetterGifPicker (and Equicord's copies).",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/picker-gif-sticker",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "4f1b1cbc59faf2f930a7fe967e6ad1651a221b329efb723627a792dced8ef6c3",
+  "category": "Media",
+  "tags": [
+    "gif",
+    "stickers",
+    "picker",
+    "composer"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "GifPaste",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/gifPaste"
+    },
+    {
+      "mod": "Vencord",
+      "name": "StickerPaste",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/stickerPaste"
+    },
+    {
+      "mod": "Vencord",
+      "name": "BetterGifPicker",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/betterGifPicker"
+    },
+    {
+      "mod": "Equicord",
+      "name": "GifPaste",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/gifPaste"
+    },
+    {
+      "mod": "Equicord",
+      "name": "StickerPaste",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/stickerPaste"
+    },
+    {
+      "mod": "Equicord",
+      "name": "BetterGifPicker",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/betterGifPicker"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/picker-gif-sticker",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.picker-gif-sticker.webp",
+  "permissions": {
+    "capabilities": [
+      "ui.modify"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "GifPaste",
+        "StickerPaste",
+        "BetterGifPicker"
+      ],
+      "Equicord": [
+        "GifPaste",
+        "StickerPaste",
+        "BetterGifPicker"
+      ]
+    },
+    "settings": {}
+  }
+}

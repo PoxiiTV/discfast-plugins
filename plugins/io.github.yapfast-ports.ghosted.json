@@ -1,0 +1,61 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.ghosted",
+  "name": "Ghosted",
+  "version": "1.0.0",
+  "description": "A ghost button at the foot of the server rail counts the direct messages you haven't answered, and opens a list of them. A DM is a ghost while its last message is theirs: your reply clears it. Leave out bots and chosen people, only count recent conversations, and unghost a DM from its menu. A port of Equicord's Ghosted.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/ghosted",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "ff3b5f477186b1cfa2cb9a7479a4ebc18bc1373431db511d61e3cdd10b666ad0",
+  "category": "Utility",
+  "tags": [
+    "utility",
+    "dms",
+    "rail"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "Ghosted",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/ghosted"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/ghosted",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.ghosted.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "servers.read",
+      "storage",
+      "ui.modify",
+      "channels.decorate"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "ignoreBots": "ignore_bots",
+        "maxInactiveTimeMs": "max_inactive",
+        "showDmIcons": {
+          "note": "impossible: no plugin mark on a DM's row. needs-host-API: DM row mark"
+        },
+        "ignoreGroupDms": "exclude_groups",
+        "exemptedChannels": {
+          "note": "mapped: exempt_people (people picked by name, rather than DM channel ids)"
+        }
+      }
+    },
+    "names": {
+      "Equicord": [
+        "Ghosted"
+      ]
+    }
+  }
+}

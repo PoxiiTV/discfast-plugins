@@ -1,0 +1,39 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.custom-commands",
+  "name": "Custom Commands",
+  "version": "1.0.0",
+  "description": "Your own tags: saved replies sent with /tag, with {{arguments=defaults}} filled from the command, private answers only you see, tags made and removed with commands or in settings, and an optional inline prefix that expands ;;name as you send. A port of Vencord's CustomCommands.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/custom-commands",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "3b4b4f2052d9b140cb4dc8bf64513521ab34ff359dab13330457c734cd49cd74",
+  "category": "Chat",
+  "tags": [
+    "commands",
+    "composer"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "CustomCommands (formerly MessageTags)",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/customCommands"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/custom-commands",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.custom-commands.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.send",
+      "messages.intercept",
+      "storage",
+      "servers.read"
+    ],
+    "network": []
+  }
+}

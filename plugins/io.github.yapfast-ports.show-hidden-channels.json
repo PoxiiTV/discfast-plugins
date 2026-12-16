@@ -1,0 +1,76 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.show-hidden-channels",
+  "name": "Show Hidden Channels",
+  "version": "1.1.0",
+  "description": "Lists the channels of a server you can't see, who is connected to the private voice ones and who may see them, and marks them with an eye or a lock in the channel list. A port of Vencord's ShowHiddenChannels (also Equicord's).",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/show-hidden-channels",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "f8bdac84001696ba5fb2be523bc20ef2948a7fb4892dffe0117635ae7c8f0d82",
+  "category": "Servers",
+  "tags": [
+    "channels",
+    "servers",
+    "utility"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ShowHiddenChannels",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/showHiddenChannels"
+    },
+    {
+      "mod": "Equicord",
+      "name": "ShowHiddenChannels",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/plugins/showHiddenChannels"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/show-hidden-channels",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.show-hidden-channels.webp",
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "channels.decorate"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "ShowHiddenChannels"
+      ],
+      "Equicord": [
+        "ShowHiddenChannels"
+      ]
+    },
+    "settings": {
+      "Vencord": {
+        "showMode": {
+          "to": "show_mode",
+          "how": "map",
+          "map": {
+            "0": "lock_icon",
+            "1": "eye_right"
+          }
+        }
+      },
+      "Equicord": {
+        "showMode": {
+          "to": "show_mode",
+          "how": "map",
+          "map": {
+            "0": "lock_icon",
+            "1": "lock_right",
+            "2": "eye_right"
+          }
+        }
+      }
+    }
+  }
+}

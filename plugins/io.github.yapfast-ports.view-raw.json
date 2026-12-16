@@ -1,0 +1,75 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.view-raw",
+  "name": "ViewRaw",
+  "version": "1.0.0",
+  "description": "View and copy the raw data of a message, person, profile, conversation, server or role: a View raw row in their menus, and a button on a message's hover bar. A port of Vencord's and Equicord's ViewRaw.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/view-raw",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "f9bbca62272922697f5744bdf7197df9f307d0319db2587c60d9359e8ada0305",
+  "category": "Utility",
+  "tags": [
+    "menu",
+    "clipboard",
+    "developer"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ViewRaw",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/viewRaw"
+    },
+    {
+      "mod": "Equicord",
+      "name": "ViewRaw",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/viewRaw"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/view-raw",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.view-raw.webp",
+  "permissions": {
+    "capabilities": [
+      "clipboard.write",
+      "messages.read",
+      "people.read",
+      "servers.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "messageContextMenu": {
+          "to": "message_menu",
+          "accept": "on by default here (off in the original): the menu is where the second action lives"
+        },
+        "sortKeys": {
+          "note": "not needed: the plugin's JSON library always writes keys alphabetically (the original's default)"
+        },
+        "clickMethod": {
+          "to": "click_method",
+          "accept": "a Yapfast hover button has one click: it views or copies; the other action is the menu row"
+        }
+      },
+      "Equicord": {
+        "messageContextMenu": {
+          "to": "message_menu",
+          "accept": "see Vencord"
+        },
+        "sortKeys": {
+          "note": "not needed: see Vencord"
+        },
+        "clickMethod": {
+          "to": "click_method",
+          "accept": "see Vencord"
+        }
+      }
+    }
+  }
+}

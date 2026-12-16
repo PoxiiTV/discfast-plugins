@@ -1,0 +1,88 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.better-activities",
+  "name": "Better Activities",
+  "version": "1.0.1",
+  "description": "What people are doing as a bare green icon beside their name in the member list (a gamepad for playing, music for Spotify, a globe for streaming, an eye for watching\u2026), each kind on or off (playing and listening start off, since Yapfast already draws those), people and activities left out by pick. Yapfast already shows each member's activity icon and name under their name, and every activity on their profile, so this adds only the per-kind mark and the filters. A port of Equicord's BetterActivities and BetterDiscord's ActivityIcons.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/better-activities",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "a40a169247a4f2185584e9197e634aec47553234a595f3d3c1aa8fa026d73366",
+  "category": "Social",
+  "tags": [
+    "activity",
+    "member list",
+    "profiles"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "BetterActivities",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/betterActivities"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "ActivityIcons",
+      "url": "https://github.com/Neodymium7/BetterDiscordStuff/tree/main/ActivityIcons"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/better-activities",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.better-activities.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "MemberListActivities"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "memberList": "member_list",
+        "specialFirst": "special_first",
+        "iconSize": {
+          "note": "impossible: the member list's badge text is Yapfast's size. needs-host-API: member badge size"
+        },
+        "renderGifs": {
+          "note": "not needed: no activity pictures are drawn (Yapfast's profile has them)"
+        },
+        "removeGameActivityStatus": {
+          "note": "impossible: Yapfast's own activity line isn't a plugin's to remove. needs-host-API: hide native activity line"
+        },
+        "userPopout": {
+          "note": "built in: Yapfast's profile card lists every activity"
+        },
+        "hideTooltip": {
+          "note": "impossible: no hook on Yapfast's activity tooltips. needs-host-API: hide native activity line"
+        },
+        "allActivitiesStyle": {
+          "note": "built in: see userPopout (the carousel/list copy was removed from this port)"
+        }
+      },
+      "BetterDiscord": {
+        "settings.normalActivityIcons": "playing",
+        "settings.listeningIcons": "spotify",
+        "settings.watchingIcons": {
+          "to": "watching",
+          "accept": "on here because Yapfast draws no mark of its own for watching"
+        },
+        "settings.richPresenceIcons": {
+          "note": "mapped: playing (normal activity icons); Yapfast draws its own icon for rich presence"
+        },
+        "settings.platformIcons": {
+          "note": "impossible: presence carries no platform. needs-host-API: platform on presence"
+        }
+      }
+    }
+  }
+}

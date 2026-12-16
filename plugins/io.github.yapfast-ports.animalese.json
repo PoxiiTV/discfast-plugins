@@ -1,0 +1,52 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.animalese",
+  "name": "Animalese",
+  "version": "1.0.1",
+  "description": "Plays animal crossing animalese for every message that arrives in the conversation you have open (they yap a lot): each letter is said with Equicord's own Animalese voice samples, at the pitch, speed and volume you choose. Heads up: when it starts it downloads its 30 voice samples from GitHub (raw.githubusercontent.com, Equicord's Equibored repository), as the original does, and it plays a sound for every message, which gets noisy in a busy channel. A port of Equicord's Animalese.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/animalese",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "f68c959f4441fbb91e1bf25f92d132f39e5a9798e41fc112b30922a408ae185f",
+  "category": "Sounds",
+  "tags": [
+    "sounds",
+    "messages"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "Animalese",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/animalese"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/animalese",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.animalese.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "servers.read",
+      "audio.play",
+      "network"
+    ],
+    "network": [
+      "raw.githubusercontent.com"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "volume": {
+          "to": "volume",
+          "how": "scale",
+          "factor": 100
+        }
+      }
+    }
+  }
+}

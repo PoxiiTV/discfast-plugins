@@ -1,0 +1,54 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.userpfp",
+  "name": "UserPFP",
+  "version": "1.0.0",
+  "description": "Custom avatars for people, from the shared UserPFP database and from a list of your own, shown on their profile card, the one place Yapfast draws a plugin's avatar today. A port of Equicord's UserPFP.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/userpfp",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "5de9613909a506f9fa1551d6823c8908c0762f12835958eb38e707c40eb941a8",
+  "category": "Appearance",
+  "tags": [
+    "avatars",
+    "identity"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "UserPFP",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/userpfp"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/userpfp",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.userpfp.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "network",
+      "storage",
+      "open.app"
+    ],
+    "network": [
+      "userpfp.github.io"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "overrideServerAvatars": {
+          "note": "mapped: the identity avatar replaces the one shown, server avatars included (Yapfast's identity has no per-server choice)"
+        },
+        "preferNitro": {
+          "note": "dropped: a person's own animated avatar isn't told apart; leftover (people.get avatar a_ prefix)"
+        },
+        "databaseSource": "database_url"
+      }
+    }
+  }
+}

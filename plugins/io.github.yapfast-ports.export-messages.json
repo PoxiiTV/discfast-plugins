@@ -1,0 +1,48 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.export-messages",
+  "name": "Export Messages",
+  "version": "1.0.0",
+  "description": "A message's menu row that saves the message to a file you choose, and /export-messages that saves the last messages of the conversation on screen, as plain text, Markdown or JSON. A port of Equicord's ExportMessages. Similar: Copier (copies message details to the clipboard).",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/export-messages",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "f2c415b6107dce8c2d03cbd52b860d5d3ec877bec12e6b4f2949fdde97663801",
+  "category": "Utility",
+  "tags": [
+    "export",
+    "menu"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ExportMessages",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/exportMessages"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/export-messages",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.export-messages.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "servers.read",
+      "files.save",
+      "people.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "openFileAfterExport": {
+          "note": "impossible: files.save gives no path back to open. needs-host-API: open.file after files.save"
+        }
+      }
+    }
+  }
+}

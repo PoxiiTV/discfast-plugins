@@ -1,0 +1,50 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.signature",
+  "name": "Signature",
+  "version": "1.0.0",
+  "description": "Adds a signature line to the end of every message you send, with a switch beside the composer, a keybind and a menu row to turn it on and off. Heads up: it signs every message you send while it is on. A port of Equicord's Signature.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/signature",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "2073891ebe669e40e2c6267be4a6f4930302fc468f1c42031a143cd07b5077cf",
+  "category": "Chat",
+  "tags": [
+    "composer",
+    "messages"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "Signature",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/signature"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/signature",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.signature.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "keybinds",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "textHeader": "header",
+        "showIcon": "show_button",
+        "isEnabled": "start_on",
+        "contextMenu": {
+          "note": "impossible: a manifest's menu row can't depend on a setting. needs-host-API: menu row when setting"
+        }
+      }
+    }
+  }
+}

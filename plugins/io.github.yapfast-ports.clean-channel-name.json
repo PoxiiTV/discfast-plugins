@@ -1,0 +1,47 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.clean-channel-name",
+  "name": "Clean Channel Name",
+  "version": "1.0.0",
+  "description": "Removes emoji and decoration from channel and category names in the sidebar, so \ud83d\udd25\u2503general-chat\u30fb\u2728 reads general-chat. Leave chosen channels alone with a menu row, and choose what gets cleaned. Only the name the sidebar shows changes. A port of Equicord's CleanChannelName.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/clean-channel-name",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "c12b16974c2938d1501c4863d416c3d31b506b664391ffff3744aac3a645f337",
+  "category": "Appearance",
+  "tags": [
+    "appearance",
+    "servers",
+    "customisation"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "CleanChannelName",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/cleanChannelName"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/clean-channel-name",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.clean-channel-name.webp",
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "channels.decorate",
+      "ui.modify",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "CleanChannelName"
+      ]
+    }
+  }
+}

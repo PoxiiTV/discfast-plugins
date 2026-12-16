@@ -1,0 +1,115 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.file-upload",
+  "name": "File Upload",
+  "version": "1.0.1",
+  "description": "Sends files you attach to a host of your choosing instead of Discord, and puts the link in your message: Zipline, E-Z Host, Nest, Catbox, Litterbox (files that expire), 0x0.st, GoFile, tmpfiles.org, buzzheavier, temp.sh, filebin, PixelVault, PixelDrain, a ShareX custom uploader, WebDAV (Nextcloud, ownCloud) or your own server. Only files over a size you set, or every file. A port of Equicord's FileUpload.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/file-upload",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "91b5975e746d153e307727ea3f92b3ca420a79e3e52224a1520a85a837709a6f",
+  "category": "Utility",
+  "tags": [
+    "uploads",
+    "hosting"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "FileUpload",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/fileUpload"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/file-upload",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.file-upload.webp",
+  "permissions": {
+    "capabilities": [
+      "uploads.intercept",
+      "network",
+      "clipboard.write"
+    ],
+    "network": [
+      "catbox.moe",
+      "litterbox.catbox.moe",
+      "0x0.st",
+      "api.e-z.host",
+      "nest.rip",
+      "upload.gofile.io",
+      "tmpfiles.org",
+      "w.buzzheavier.com",
+      "temp.sh",
+      "filebin.net",
+      "pixelvault.co",
+      "pixeldrain.com"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "serviceType": {
+          "to": "service",
+          "how": "map",
+          "map": {
+            "zipline": "zipline",
+            "nest": "nest",
+            "ezhost": "ezhost",
+            "catbox": "catbox",
+            "0x0": "0x0",
+            "litterbox": "litterbox",
+            "sharex": "sharex",
+            "gofile": "gofile",
+            "tmpfiles": "tmpfiles",
+            "buzzheavier": "buzzheavier",
+            "tempsh": "tempsh",
+            "filebin": "filebin",
+            "pixelvault": "pixelvault",
+            "pixeldrain": "pixeldrain",
+            "webdav": "webdav"
+          }
+        },
+        "serviceUrl": "zipline_url",
+        "ziplineToken": "zipline_token",
+        "ziplineStripExtension": "zipline_strip_extension",
+        "ziplineOriginalName": "zipline_original_name",
+        "folderId": "zipline_folder",
+        "ezHostKey": "ezhost_key",
+        "nestToken": "nest_token",
+        "catboxUserhash": "catbox_userhash",
+        "litterboxExpiry": "expiry",
+        "sharexConfig": "sharex_config",
+        "gofileToken": "gofile_token",
+        "pixelVaultKey": "pixelvault_key",
+        "pixelDrainKey": "pixeldrain_key",
+        "webdavUrl": "webdav_url",
+        "webdavUsername": "webdav_username",
+        "webdavPassword": "webdav_password",
+        "webdavDirectory": "webdav_directory",
+        "webdavServerType": "webdav_server",
+        "webdavShareType": "webdav_share",
+        "stripQueryParams": "strip_query",
+        "embedProxyEnabled": "embed_proxy",
+        "preserveOriginalFilename": "original_name",
+        "autoCopy": "auto_copy",
+        "autoSend": "insert",
+        "autoFormat": "angle",
+        "bypassDiscordUploadOnlyOverLimit": {
+          "to": "when",
+          "how": "map",
+          "map": {
+            "true": "over",
+            "false": "always"
+          }
+        },
+        "uploadAllowedFileTypes": "allowed_types",
+        "autoUploadPastedFiles": {
+          "note": "dropped: uploading a pasted file to the service instead of Discord is a leftover (attachment_pre_upload hook + the upload chain)"
+        }
+      }
+    }
+  }
+}

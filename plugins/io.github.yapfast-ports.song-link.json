@@ -1,0 +1,49 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.song-link",
+  "name": "Song Link",
+  "version": "1.0.0",
+  "description": "Under a Spotify, Apple Music, YouTube Music or Tidal link, shows buttons that open the same song on the other streaming services, found through song.link. /songlink looks any music link up. Heads up: each link you see is sent to song.link to be looked up. A port of Equicord's SongLink.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/song-link",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "36b6bc8c70401d1eca388d5d39171bb0844a74a8f28c949da4ad591f859fdd07",
+  "category": "Music",
+  "tags": [
+    "music",
+    "links"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "SongLink",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/songLink.desktop"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/song-link",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.song-link.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "network",
+      "open.app",
+      "storage"
+    ],
+    "network": [
+      "api.song.link"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "userCountry": "country",
+        "includeMetadata": "metadata"
+      }
+    }
+  }
+}

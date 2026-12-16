@@ -1,0 +1,55 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.fast-delete-channels",
+  "name": "Fast Delete Channels",
+  "version": "1.0.0",
+  "description": "A key shows a trash button on the channel list's rows; pressing one deletes that channel at once. A port of Equicord's FastDeleteChannels.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/fast-delete-channels",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "f27ba3fda019c7dcfcb4a3e9b85e69e5d8daf32bca14431c854c61b416e550b9",
+  "category": "Servers",
+  "tags": [
+    "channels",
+    "servers",
+    "utility"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "FastDeleteChannels",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/fastDeleteChannels"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/fast-delete-channels",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.fast-delete-channels.webp",
+  "permissions": {
+    "capabilities": [
+      "keybinds",
+      "servers.read",
+      "servers.manage",
+      "channels.decorate"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "FastDeleteChannels"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "keyBind": "key_bind",
+        "reqCtrl": "req_ctrl",
+        "reqShift": "req_shift",
+        "reqAlt": "req_alt"
+      }
+    }
+  }
+}

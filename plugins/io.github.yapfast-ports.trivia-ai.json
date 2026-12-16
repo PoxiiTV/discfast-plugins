@@ -1,0 +1,65 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.trivia-ai",
+  "name": "Trivia AI",
+  "version": "1.0.0",
+  "description": "A message's menu row, Answer with AI, that sends the message (and as many before it as you choose) to an AI service with your own API key, then puts the answer in your composer, shows it, or sends it. The message text leaves your computer for the service you pick. A port of Equicord's TriviaAI.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/trivia-ai",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "b92cb4e851490f08ce5a5816caca2cf1d57345f4da72714432b532aad9aa40e5",
+  "category": "Utility",
+  "tags": [
+    "ai",
+    "menu",
+    "network"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "TriviaAI",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/triviaAI"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/trivia-ai",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.trivia-ai.webp",
+  "permissions": {
+    "capabilities": [
+      "network",
+      "messages.read",
+      "servers.read",
+      "messages.send",
+      "storage"
+    ],
+    "network": [
+      "openrouter.ai",
+      "api.openai.com",
+      "api.groq.com",
+      "generativelanguage.googleapis.com",
+      "api.mistral.ai",
+      "api.deepseek.com",
+      "api.together.xyz"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "supportImages": {
+          "note": "dropped: pictures aren't sent to the model; leftover (media.get + base64 to the provider)"
+        },
+        "sendImagesAsBase64": {
+          "note": "dropped: see supportImages"
+        },
+        "mode": {
+          "to": "mode",
+          "accept": "Clyde (Discord's bot persona) has no meaning here; reply, draft or a dialog"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.copy-emoji-markdown",
+  "name": "Copy Emoji Markdown",
+  "version": "1.0.0",
+  "description": "Copies an emoji as the text Discord writes for it, such as <:blobcatcozy:1026533070955872337>, from a reaction's right-click or a message's menu (which lists every emoji in the message). It can copy the emoji's picture link, ID or :name: instead, and a standard emoji as the character or as its :name:. A port of Vencord's CopyEmojiMarkdown.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/copy-emoji-markdown",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "d7f5cf2d339660c8b7d24c870de90a2ebd2e997931865b6d44e560936372e7ce",
+  "category": "Utility",
+  "tags": [
+    "emoji",
+    "clipboard",
+    "menus"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "CopyEmojiMarkdown",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/copyEmojiMarkdown"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/copy-emoji-markdown",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.copy-emoji-markdown.webp",
+  "permissions": {
+    "capabilities": [
+      "clipboard.write",
+      "servers.read",
+      "messages.read"
+    ],
+    "network": []
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.show-connections",
+  "name": "Show Connections",
+  "version": "1.0.0",
+  "description": "Shows the accounts someone has linked to their Discord (Steam, Spotify, GitHub and the rest) as their service's logo on their profile card and beside a DM, which Yapfast doesn't draw as logos (its own Connections list is a chain icon, on the full profile and, if you turn it on, on cards). Each logo names the account on hover and opens it, or copies its name. Choose which services show, the size and the layout, and see a GitHub account's organisations. Cards and the DM panel read the accounts with the profile Yapfast already fetched. A port of Vencord's ShowConnections, with Equicord's GitHub organisations and BetterDiscord's per-service choices.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/show-connections",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "6bed453fcfd9f97885801d76bf6caf000e365e15f64059068b151a487d8d3a94",
+  "category": "Social",
+  "tags": [
+    "profiles",
+    "connections",
+    "friends"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ShowConnections",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/showConnections"
+    },
+    {
+      "mod": "Equicord",
+      "name": "ShowConnections",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/showConnections"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "ShowConnections",
+      "url": "https://betterdiscord.app/plugin/ShowConnections"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/show-connections",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.show-connections.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "network",
+      "storage",
+      "open.app",
+      "clipboard.write"
+    ],
+    "network": [
+      "api.github.com"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "iconSize": "icon_size",
+        "iconSpacing": {
+          "to": "icon_spacing",
+          "how": "map",
+          "map": {
+            "0": "compact",
+            "1": "cozy",
+            "2": "roomy"
+          }
+        }
+      },
+      "Equicord": {
+        "iconSize": "icon_size",
+        "iconSpacing": {
+          "to": "icon_spacing",
+          "how": "map",
+          "map": {
+            "0": "compact",
+            "1": "cozy",
+            "2": "roomy"
+          }
+        },
+        "showGithubOrgs": "show_github_orgs",
+        "showOnModal": {
+          "note": "built in: Yapfast's full profile lists connections already (profile/body.rs)"
+        }
+      },
+      "BetterDiscord": {
+        "general.showVerifiedBadge": "show_verified",
+        "general.useColoredIcons": {
+          "note": "dropped: the logos ship as light and dark single-colour marks (Simple Icons, CC0); no coloured set"
+        },
+        "general.useColoredTooltips": {
+          "note": "built in: tooltips take the theme's colours"
+        },
+        "general.showDetails": {
+          "note": "impossible: needs-host-API: people.profile connection metadata"
+        },
+        "general.openWebpage": {
+          "note": "mapped: click (open or copy)"
+        }
+      }
+    }
+  }
+}

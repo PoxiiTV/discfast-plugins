@@ -1,0 +1,82 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.permissions-viewer",
+  "name": "Permissions Viewer",
+  "version": "1.0.0",
+  "description": "See what a member, a channel or a server's roles may do, even where you can't edit them. View permissions on a member's, a channel's, a server's or a role's menu opens a window with every permission a role grants or a channel overwrite allows or denies, who gives each one, and a search; a member's profile can list their permissions too. A port of Vencord's PermissionsViewer and BetterDiscord's PermissionsViewer.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/permissions-viewer",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "eecc7308726306e2915dbc2edf8bcb80237f823b4db0c60b913ae7b92e9f2b6d",
+  "category": "Servers",
+  "tags": [
+    "servers",
+    "roles",
+    "permissions",
+    "menus"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "PermissionsViewer",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/permissionsViewer"
+    },
+    {
+      "mod": "Equicord",
+      "name": "PermissionsViewer",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/plugins/permissionsViewer"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "PermissionsViewer",
+      "url": "https://github.com/zerebos/BetterDiscordAddons/blob/49cdbe56ffc5d9d815663d83454cbe361af2b2cf/Plugins/PermissionsViewer/PermissionsViewer.plugin.js"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/permissions-viewer",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.permissions-viewer.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "servers.read",
+      "clipboard.write",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "PermissionsViewer"
+      ],
+      "Equicord": [
+        "PermissionsViewer"
+      ],
+      "BetterDiscord": [
+        "PermissionsViewer"
+      ]
+    },
+    "settings": {
+      "Vencord": {
+        "permissionsSortOrder": {
+          "to": "permissions_sort_order",
+          "how": "map",
+          "map": {
+            "0": "highest",
+            "1": "lowest"
+          }
+        }
+      },
+      "BetterDiscord": {
+        "settings.contextMenus": "context_menus",
+        "settings.popouts": "popouts",
+        "settings.showNeutral": "show_neutral"
+      },
+      "Equicord": "Vencord"
+    }
+  }
+}

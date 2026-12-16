@@ -1,0 +1,37 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.markdown-tables",
+  "name": "Markdown Tables",
+  "version": "1.1.0",
+  "description": "Renders GitHub-style markdown tables found in messages: as a real table under the message (the pipes text taken away), or as aligned columns in place. A port of Equicord's MarkdownTables.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/markdown-tables",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "acae27b9b4a9bd425786c40cd5e78a1ac98231e819139d6e67d2e07574a00861",
+  "category": "Chat",
+  "tags": [
+    "markdown",
+    "messages"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "MarkdownTables",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/markdownTables"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/markdown-tables",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.markdown-tables.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "messages.filter"
+    ],
+    "network": []
+  }
+}

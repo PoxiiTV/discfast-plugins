@@ -1,0 +1,55 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.send-timestamps",
+  "name": "Send Timestamps",
+  "version": "1.0.0",
+  "description": "Send Discord timestamps easily: a calendar button beside the composer opens a picker with every format, and a time typed in backticks (`18:30`), or plainly (5pm, 17.11.2003, in 2 hours), is sent as a timestamp each reader sees in their own time zone. A port of Vencord's and Equicord's SendTimestamps and BetterDiscord's InsertTimestamps and ReplaceTimestamps.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/send-timestamps",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "e62ab2c987fa8c867d63a62ab5016175a7b82bc1aec0d29a68940505a6124797",
+  "category": "Chat",
+  "tags": [
+    "composer",
+    "commands",
+    "time"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "SendTimestamps",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/sendTimestamps"
+    },
+    {
+      "mod": "Equicord",
+      "name": "SendTimestamps",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/sendTimestamps"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "InsertTimestamps",
+      "url": "https://github.com/Vendicated/BetterDiscordPlugins/tree/main/Plugins/InsertTimestamps"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "ReplaceTimestamps",
+      "url": "https://github.com/domi-btnr/BetterDiscordStuff/tree/development/src/plugins/ReplaceTimestamps"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/send-timestamps",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.send-timestamps.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "clipboard.write",
+      "keybinds",
+      "servers.read"
+    ],
+    "network": []
+  }
+}

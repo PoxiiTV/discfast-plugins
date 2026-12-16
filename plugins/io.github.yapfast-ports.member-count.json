@@ -1,0 +1,62 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.member-count",
+  "name": "Member Count",
+  "version": "1.0.0",
+  "description": "Shows how many members a server has, how many are online and how many are in voice: on the server's tooltip, as a count on its tile if you like, and in a dialog from the server menu (Member count). The online count is the open server's member list; Yapfast does not send a member list's header to plugins. A port of Vencord's MemberCount (Equicord's is the same).",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/member-count",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "a8ae8264cdfc6e80c4705d3ad92472f7538b659a07640cd6527d49b1cf4b49ca",
+  "category": "Servers",
+  "tags": [
+    "servers",
+    "members",
+    "counts"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "MemberCount",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/memberCount"
+    },
+    {
+      "mod": "Equicord",
+      "name": "MemberCount",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/plugins/memberCount"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/member-count",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.member-count.webp",
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "people.read",
+      "voice.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "MemberCount"
+      ],
+      "Equicord": [
+        "MemberCount"
+      ]
+    },
+    "settings": {
+      "Vencord": {
+        "toolTip": "tooltip",
+        "memberList": "menu_row",
+        "voiceActivity": "voice_activity"
+      },
+      "Equicord": "Vencord"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.file-pills",
+  "name": "File Pills",
+  "version": "1.0.1",
+  "description": "A bare link to a file sent on Discord (a cdn.discordapp.com or media.discordapp.net attachment address) shows as the file's name, a link of its own, instead of the long address. A port of Yapfast's file link pills.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/file-pills",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "8a5bed8ff58259c360c57f885b8c36b86bb9bf3269d44fc0342faa8d46d6885a",
+  "category": "Chat",
+  "tags": [
+    "links",
+    "files",
+    "messages"
+  ],
+  "ported_from": [
+    {
+      "mod": "Yapfast",
+      "name": "File link pills (invite cards, file link pills, embed fold and mentions, reply hover, image viewer through the conversation)",
+      "url": "https://github.com/yapfast/yapfast/pull/342"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/file-pills",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.file-pills.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "messages.filter"
+    ],
+    "network": []
+  }
+}

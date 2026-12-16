@@ -1,0 +1,57 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.typing-indicator",
+  "name": "Typing Indicator",
+  "version": "1.0.0",
+  "description": "Adds an indicator on a channel's row in the channel list while someone is typing there: an icon badge with how many, and a tooltip naming them. Choose what shows, which channels and people count, and how long a typist is kept. A port of Vencord's TypingIndicator.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/typing-indicator",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "297f1bb35cebd4a40306dd193b5e694b2bcf0fc33d2f29f5e291f9221621f039",
+  "category": "Notifications",
+  "tags": [
+    "notifications",
+    "channels",
+    "typing"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "TypingIndicator",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/typingIndicator"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/typing-indicator",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.typing-indicator.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "servers.read",
+      "people.read",
+      "channels.decorate"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "TypingIndicator"
+      ]
+    },
+    "settings": {
+      "Vencord": {
+        "includeCurrentChannel": "include_current_channel",
+        "includeMutedChannels": "include_muted_channels",
+        "includeIgnoredUsers": "include_ignored_users",
+        "includeBlockedUsers": "include_blocked_users",
+        "indicatorMode": "indicator_mode"
+      },
+      "Equicord": "Vencord"
+    }
+  }
+}

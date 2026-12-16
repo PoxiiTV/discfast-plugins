@@ -1,0 +1,113 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.translate",
+  "name": "Translate",
+  "version": "1.0.0",
+  "description": "Translate any message from its menu, and your own draft before you send it, with Google Translate or DeepL. The translation shows in a dialog and under the message. Pick the languages, the service and how it's shown. A port of Vencord's Translate and BetterDiscord's Translator. Similar: Message Translate (translates every message you read, without a click).",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/translate",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "588b490c130a051f84d9ee44396717119f6357b52b179477038c1ead182c3eb2",
+  "category": "Chat",
+  "tags": [
+    "language",
+    "messages"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "Translate",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/translate"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "Translator",
+      "url": "https://betterdiscord.app/plugin/Translator"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/translate",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.translate.webp",
+  "permissions": {
+    "capabilities": [
+      "network",
+      "messages.read",
+      "servers.read",
+      "storage",
+      "keybinds"
+    ],
+    "network": [
+      "api-free.deepl.com",
+      "api.deepl.com",
+      "translate.googleapis.com",
+      "translate.kagi.com"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "service": {
+          "to": "service",
+          "how": "map",
+          "map": {
+            "google": "google",
+            "deepl": "deepl",
+            "deepl-pro": "deepl_pro",
+            "kagi": "kagi"
+          }
+        },
+        "deeplApiKey": "deepl_key",
+        "kagiSession": "kagi_session",
+        "receivedInput": "from",
+        "receivedOutput": "to",
+        "sentInput": "draft_from",
+        "sentOutput": "draft_to",
+        "autoTranslate": {
+          "note": "impossible: a send hook has 25 ms and a translation takes a request; the composer button translates the draft in place. needs-host-API: async message_pre_send"
+        },
+        "showAutoTranslateTooltip": {
+          "note": "impossible: see autoTranslate"
+        }
+      },
+      "Equicord": "Vencord",
+      "BetterDiscord": {
+        "engines.translator": {
+          "to": "service",
+          "accept": "BD's typed engine name became a select of the services this port speaks"
+        },
+        "engines.backup": {
+          "to": "backup",
+          "accept": "see engines.translator"
+        },
+        "choices.received.input": "from",
+        "choices.received.output": "to",
+        "choices.sent.input": "draft_from",
+        "choices.sent.output": "draft_to",
+        "general.addTranslateButton": "button",
+        "general.addQuickTranslateButton": "hover_button",
+        "general.sendOriginalMessage": "send_original",
+        "general.showOriginalMessage": {
+          "to": "original",
+          "accept": "on here: the translation is a line under the message and the original stays as Vencord shows it"
+        },
+        "general.useSpoilerInOriginal": "spoiler_original",
+        "exceptions.wordStart": {
+          "to": "exceptions",
+          "how": "list",
+          "field": "prefix"
+        },
+        "prefixes.translationPrefixData": {
+          "to": "prefixes",
+          "how": "list"
+        },
+        "general.usePerChatTranslation": {
+          "note": "dropped: one language pair for every conversation; per-conversation languages are a leftover (storage per room + the page)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.limitless-screenshare",
+  "name": "Limitless Screenshare",
+  "version": "1.0.3",
+  "description": "Go Live at any frame rate from 1 to 120 and at any of Yapfast's resolutions, from one dialog in the voice panel: pick a resolution, type a frame rate or press one of your presets, then Go live. Yapfast's own share menu stops at 60 fps; this adds the rest. Sharing at a high rate needs a fast connection and a strong computer. A port of Equicord's LimitlessScreenshare.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/limitless-screenshare",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "3841998cfeea596732d327844605419cdc2b73c0032402d0afed8e84fe0e61c4",
+  "category": "Voice",
+  "tags": [
+    "voice",
+    "screenshare"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "LimitlessScreenshare",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/limitlessScreenshare"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/limitless-screenshare",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.limitless-screenshare.webp",
+  "permissions": {
+    "capabilities": [
+      "voice.read",
+      "voice.control",
+      "voice.screen",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "LimitlessScreenshare"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "maxFPS": "max_fps",
+        "maxResolution": {
+          "note": "mapped: the Offer 480p..1440p and Offer Source switches; Yapfast's quality picker has presets, not a slider"
+        },
+        "roundResolution": {
+          "note": "not needed: presets only"
+        }
+      }
+    }
+  }
+}

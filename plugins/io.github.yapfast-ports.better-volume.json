@@ -1,0 +1,46 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.better-volume",
+  "name": "Better Volume",
+  "version": "1.0.0",
+  "description": "Type an exact volume for someone in your call, or for their stream, from their menu. Yapfast's own sliders (up to 400 percent) stay as they are; this adds the number field and keeps your values for the next call. A port of BetterDiscord's BetterVolume.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/better-volume",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "7f268fe634ab012f31955ae6788130e40a550355af19f2cb3fdb2697337645e8",
+  "category": "Voice",
+  "tags": [
+    "calls",
+    "volume"
+  ],
+  "ported_from": [
+    {
+      "mod": "BetterDiscord",
+      "name": "BetterVolume",
+      "url": "https://github.com/Zerthox/BetterDiscord-Plugins/tree/master/src/BetterVolume"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/better-volume",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.better-volume.webp",
+  "permissions": {
+    "capabilities": [
+      "storage",
+      "voice.read",
+      "voice.control"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "BetterDiscord": [
+        "BetterVolume"
+      ]
+    },
+    "settings": {}
+  }
+}

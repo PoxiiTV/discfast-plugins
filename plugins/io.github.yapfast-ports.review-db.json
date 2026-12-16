@@ -1,0 +1,55 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.review-db",
+  "name": "ReviewDB",
+  "version": "1.0.0",
+  "description": "Review other users: see what people wrote about someone on ReviewDB, from a User Reviews card on their profile or View reviews in their menu, and a server's from its menu. A port of Vencord's ReviewDB (reading).",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/review-db",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "67c303d345227aa18216f8557adb2b3ae6f75e177771b6e0493657ae1fa86a3e",
+  "category": "Social",
+  "tags": [
+    "profiles",
+    "reviews"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ReviewDB",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/reviewDB"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/review-db",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.review-db.webp",
+  "permissions": {
+    "capabilities": [
+      "network",
+      "people.read",
+      "servers.read",
+      "storage",
+      "open.app"
+    ],
+    "network": [
+      "manti.vendicated.dev"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "showWarning": "notices",
+        "hideTimestamps": "hide_timestamps",
+        "hideBlockedUsers": "hide_blocked",
+        "notifyReviews": {
+          "note": "dropped: a start-up check of your own new reviews is a leftover (one request at account_ready + a toast)"
+        }
+      },
+      "Equicord": "Vencord"
+    }
+  }
+}

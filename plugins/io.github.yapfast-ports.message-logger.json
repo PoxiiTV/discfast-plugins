@@ -1,0 +1,218 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.message-logger",
+  "name": "Message Logger",
+  "version": "1.1.0",
+  "description": "Keeps deleted messages on screen in the look you choose, remembers edits, and keeps deleted pictures. Log everything except a blocklist, or only an allowlist, of servers, channels, DMs and people, picked by name or from their menu. /logger opens a searchable, exportable log. A port of Vencord's MessageLogger, Equicord's MessageLoggerEnhanced and BetterDiscord's MessageLoggerV2. Similar: Message Logger Enhanced (running both logs every message twice, so use one).",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/message-logger",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "278b085b89cdc36943fcb486bea5622a432743cdab2b7c9f5f35f5cb07ecc5f6",
+  "category": "Chat",
+  "tags": [
+    "messages",
+    "history"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "MessageLogger",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/messageLogger"
+    },
+    {
+      "mod": "Equicord",
+      "name": "MessageLoggerEnhanced",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/messageLoggerEnhanced"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "MessageLoggerV2",
+      "url": "https://github.com/1Lighty/BetterDiscordPlugins/tree/master/Plugins/MessageLoggerV2"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/message-logger",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.message-logger.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "messages.retain",
+      "messages.filter",
+      "storage",
+      "files.save",
+      "files.open",
+      "media.read",
+      "servers.read",
+      "people.read",
+      "notifications"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "ignoreUsers": {
+          "note": "page: the People list (picked by name, allow or block) on the plugin's own settings page"
+        },
+        "ignoreChannels": {
+          "note": "page: the Channels and DMs lists on the plugin's own settings page"
+        },
+        "ignoreGuilds": {
+          "note": "page: the Servers list on the plugin's own settings page"
+        }
+      },
+      "Equicord": {
+        "saveImages": {
+          "note": "page: Log Deleted Attachments (attachments) on the plugin's own page"
+        },
+        "cacheMessagesFromServers": {
+          "note": "not needed: Yapfast hands the plugin every message, nothing is fetched"
+        },
+        "cacheLimit": {
+          "note": "not needed: see cacheMessagesFromServers"
+        },
+        "ignoreMutedCategories": {
+          "note": "impossible: a channel does not say which category it is in. needs-host-API: rooms.list category of a channel"
+        },
+        "permanentlyRemoveLogByDefault": {
+          "note": "dropped: the log's Remove row removes the entry for good; there is no hidden-but-kept state"
+        },
+        "hideMessageFromMessageLoggers": {
+          "note": "dropped: send, edit to a replacement, then delete needs three timed write calls inside Yapfast's five-writes-per-ten-seconds budget; left out until a host batch call exists. needs-host-API: messages.send_edit_delete or a bigger write budget"
+        },
+        "hideMessageFromMessageLoggersDeletedMessage": {
+          "note": "dropped: see hideMessageFromMessageLoggers"
+        },
+        "ShowLogsButton": {
+          "note": "impossible: the header's Open Logs button cannot be switched off by a plugin. needs-host-API: header button hide"
+        },
+        "attachmentSizeLimitInMegabytes": {
+          "note": "page: Attachment Size Limit In Kilobytes (file_kb; files live in the plugin's 700 KB-per-file storage)"
+        },
+        "whitelistedIds": {
+          "note": "page: the picked lists in allow mode"
+        },
+        "blacklistedIds": {
+          "note": "page: the picked lists in block mode"
+        },
+        "clearLogsOnRestart": {
+          "note": "page: Clear Logs On Restart (clear_on_start)"
+        }
+      },
+      "BetterDiscord": {
+        "ignoreMutedGuilds": {
+          "note": "page: Ignore Muted Guilds (muted_servers)"
+        },
+        "ignoreSelf": {
+          "note": "page: Ignore Self (own)"
+        },
+        "ignoreLocalEdits": {
+          "note": "page: Ignore Self Edits (own_edits)"
+        },
+        "ignoreLocalDeletes": {
+          "note": "page: Ignore Self (own) covers your deletes"
+        },
+        "onlyLogWhitelist": {
+          "note": "page: the lists' allow mode (scope.allow)"
+        },
+        "alwaysLogSelected": {
+          "note": "dropped: the open conversation is not exempt from the lists; pick it instead"
+        },
+        "alwaysLogDM": {
+          "note": "page: Always log DMs (always_dms)"
+        },
+        "alwaysLogGhostPings": {
+          "note": "dropped: Ghost Ping Notifications (ghost_pings) follows the lists like everything else"
+        },
+        "displayDates": {
+          "note": "page: the log rows carry a time with the day (where_from)"
+        },
+        "showDeletedMessages": {
+          "note": "page: Log Deletes (deletes)"
+        },
+        "showEditedMessages": {
+          "note": "page: Log Edits (edits)"
+        },
+        "maxShownEdits": {
+          "note": "page: Edits Shown (max_edits)"
+        },
+        "hideNewerEditsFirst": {
+          "note": "dropped: Edit history opens on the oldest version and shows the newest eight"
+        },
+        "useAlternativeDeletedStyle": {
+          "note": "page: Delete Style Red overlay (red_ground)"
+        },
+        "showPurgedMessages": {
+          "note": "impossible: Yapfast sends no bulk-delete event. needs-host-API: message_delete_bulk"
+        },
+        "restoreDeletedMessages": {
+          "note": "impossible: Yapfast keeps a deleted row only while its conversation is loaded. needs-host-API: inject a message row"
+        },
+        "showDeletedCount": {
+          "note": "dropped: no count toast on entering a conversation; the log window's tabs show the counts"
+        },
+        "showEditedCount": {
+          "note": "dropped: see showDeletedCount"
+        },
+        "displayUpdateNotes": {
+          "note": "not needed: BetterDiscord updater"
+        },
+        "reverseOrder": {
+          "note": "page: Sort Newest (newest_first)"
+        },
+        "useNotificationsInstead": {
+          "note": "dropped: Yapfast's plugin toasts are the one notice kind. needs-host-API: notifications.send"
+        },
+        "dontSaveData": {
+          "note": "page: Save Messages (save) off"
+        },
+        "autoBackup": {
+          "note": "dropped: Export Logs writes the backup by hand"
+        },
+        "aggresiveMessageCaching": {
+          "note": "not needed: Yapfast hands the plugin every message"
+        },
+        "cacheAllImages": {
+          "note": "page: Log Deleted Attachments (attachments)"
+        },
+        "dontDeleteCachedImages": {
+          "note": "page: Attachment Storage Limit (files_total_kb)"
+        },
+        "showOpenLogsButton": {
+          "note": "impossible: the header's Open Logs button is always there. needs-host-API: header button hide"
+        },
+        "blockSpamEdit": {
+          "note": "dropped: Toast On Edit shows each edit; no spam filter"
+        },
+        "sent": {
+          "note": "dropped: no toast for your own sent messages"
+        },
+        "disableToastsForLocal": {
+          "note": "dropped: Ignore Self (own) keeps your messages out of the log and its toasts"
+        },
+        "messageCacheCap": {
+          "note": "not needed: no cache"
+        },
+        "savedMessagesCap": {
+          "note": "page: Message Limit (keep)"
+        },
+        "renderCap": {
+          "note": "page: Messages To Display At Once In Logs (page_size)"
+        },
+        "obfuscateCSSClasses": {
+          "note": "not needed: no CSS"
+        },
+        "autoUpdate": {
+          "note": "not needed: BetterDiscord updater"
+        },
+        "contextmenuSubmenuName": {
+          "note": "dropped: the menu rows are named by the port"
+        }
+      }
+    }
+  }
+}

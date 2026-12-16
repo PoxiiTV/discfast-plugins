@@ -1,0 +1,52 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.voice-chat-utilities",
+  "name": "Voice Chat Utilities",
+  "version": "1.0.0",
+  "description": "Voice Tools for a whole voice channel: mention everyone in it, or mute, unmute, deafen, undeafen, disconnect or move all of them, a few at a time so Discord's rate limit isn't hit. A port of Equicord's VoiceChatUtilities.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/voice-chat-utilities",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "04e20007e150968f457174773e50b7e555812ba4e2a074486e5f2fc5ee36dc69",
+  "category": "Voice",
+  "tags": [
+    "voice",
+    "moderation",
+    "menus"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "VoiceChatUtilities",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/voiceChatUtils"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/voice-chat-utilities",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.voice-chat-utilities.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "servers.read",
+      "servers.manage"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "VoiceChatUtilities"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "waitAfter": "wait_after",
+        "waitSeconds": "wait_seconds"
+      }
+    }
+  }
+}

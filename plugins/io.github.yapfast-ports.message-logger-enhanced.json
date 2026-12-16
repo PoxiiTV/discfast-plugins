@@ -1,0 +1,96 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.message-logger-enhanced",
+  "name": "Message Logger Enhanced",
+  "version": "1.0.1",
+  "description": "Keeps deleted messages on screen and remembers edits, with ghost-ping detection, a whitelist and blacklist of servers, channels and people, saved pictures, edit diffs and a log window with search filters (user:, channel:, has:, before:). Export and import read Equicord's own log file. A port of Equicord's MessageLoggerEnhanced with the MessageLogger it builds on. Message Logger does much of the same: running both logs every message twice, so use one.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/message-logger-enhanced",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "8f631eac9fe16bfaee1649d74349897ad4f4f88efb83921a049f5ccbae8a2ea3",
+  "category": "Chat",
+  "tags": [
+    "messages",
+    "history",
+    "logging"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "MessageLoggerEnhanced",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/messageLoggerEnhanced"
+    },
+    {
+      "mod": "Equicord",
+      "name": "MessageLogger",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/messageLogger"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/message-logger-enhanced",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.message-logger-enhanced.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "messages.retain",
+      "messages.filter",
+      "messages.send",
+      "storage",
+      "files.save",
+      "files.open",
+      "media.read",
+      "servers.read",
+      "people.read",
+      "notifications",
+      "clipboard.write"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "ignoreMutedCategories": {
+          "note": "impossible: a channel does not say which category it is in. needs-host-API: rooms.list category of a channel"
+        },
+        "ShowLogsButton": {
+          "note": "impossible: the header's Open Logs button is always there. needs-host-API: a header button that follows a setting"
+        },
+        "whitelistedIds": {
+          "note": "page: the Whitelist picked by name (servers, channels, DMs, people) on the plugin's page"
+        },
+        "blacklistedIds": {
+          "note": "page: the Blacklist picked by name on the plugin's page"
+        },
+        "attachmentSizeLimitInMegabytes": {
+          "to": "attachment_size_limit_kb",
+          "accept": "kilobytes, at most 700 per file: files live in the plugin's storage, not on disk"
+        },
+        "logDeletedAttachments": {
+          "to": "save_images",
+          "accept": "Enhanced's Save Images default (off) wins over MessageLogger's; this port stands in for Enhanced"
+        },
+        "ignoreUsers": {
+          "note": "page: the Blacklist (people) on the plugin's page"
+        },
+        "ignoreChannels": {
+          "note": "page: the Blacklist (channels) on the plugin's page"
+        },
+        "ignoreGuilds": {
+          "note": "page: the Blacklist (servers) on the plugin's page"
+        },
+        "ignoreBots": {
+          "to": "ignore_bots",
+          "accept": "Enhanced's default (off) wins over MessageLogger's (on): this port stands in for Enhanced"
+        },
+        "inlineEdits": {
+          "to": "inline_edits",
+          "accept": "Vencord's on/off became four ways to show earlier versions (inline, a line, a card, menu only); inline is the default"
+        }
+      }
+    }
+  }
+}

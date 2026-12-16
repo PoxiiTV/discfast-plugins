@@ -1,0 +1,82 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.shortcut-screenshare-screen",
+  "name": "Shortcut Screenshare Screen",
+  "version": "1.0.0",
+  "description": "Start and stop a screenshare of a screen, a camera or the game you are playing from keyboard shortcuts, switch between them, and turn the share's sound on and off, while you are in a call. A port of ShortcutScreenshareScreen for BetterDiscord. Similar: Instant Screenshare.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/shortcut-screenshare-screen",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "1809eedb89fb2c44dea48aeb271548913a516664ac4d181571fc94bec9fd3025",
+  "category": "Voice",
+  "tags": [
+    "voice",
+    "screenshare",
+    "keybinds"
+  ],
+  "ported_from": [
+    {
+      "mod": "BetterDiscord",
+      "name": "ShortcutScreenshareScreen",
+      "url": "https://github.com/nicola02nb/BetterDiscord-Stuff/blob/e1a7fe7fe99567b5b74e60d3decc8f31eb2a9704/Plugins/ShortcutScreenshareScreen/ShortcutScreenshareScreen.plugin.js"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/shortcut-screenshare-screen",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.shortcut-screenshare-screen.webp",
+  "permissions": {
+    "capabilities": [
+      "keybinds",
+      "activity.read",
+      "voice.read",
+      "voice.control",
+      "voice.screen",
+      "voice.camera"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "BetterDiscord": [
+        "ShortcutScreenshareScreen"
+      ]
+    },
+    "settings": {
+      "BetterDiscord": {
+        "streamScreenKeybind": {
+          "note": "a Yapfast keybind: Settings > Keybinds, Toggle stream screen"
+        },
+        "streamDeviceKeybind": {
+          "note": "a Yapfast keybind: Settings > Keybinds, Toggle stream device"
+        },
+        "streamGameKeybind": {
+          "note": "a Yapfast keybind: Settings > Keybinds, Toggle stream game"
+        },
+        "streamStopKeybind": {
+          "note": "a Yapfast keybind: Settings > Keybinds, Stop stream"
+        },
+        "toggleSwitchSourceKeybind": {
+          "note": "a Yapfast keybind: Settings > Keybinds, Toggle switch source"
+        },
+        "toggleShareAudioKeybind": {
+          "note": "a Yapfast keybind: Settings > Keybinds, Toggle audio"
+        },
+        "toggleSharePreviewKeybind": {
+          "note": "impossible: no preview control. needs-host-API: voice.go_live preview flag"
+        },
+        "streamOptions.disablePreview": {
+          "note": "impossible: no preview control. needs-host-API: voice.go_live preview flag"
+        },
+        "screenToStream": "screen_to_stream",
+        "deviceToStream": "device_to_stream",
+        "shareAudio": "share_audio",
+        "behaviorWhileIfAlreadyStreaming": "behavior_if_streaming",
+        "showToast": "show_toast"
+      }
+    }
+  }
+}

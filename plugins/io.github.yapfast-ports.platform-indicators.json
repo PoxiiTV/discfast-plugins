@@ -1,0 +1,79 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.platform-indicators",
+  "name": "Platform Indicators",
+  "version": "1.0.1",
+  "description": "Shows where someone is signed in, with a small badge for each of Desktop, Mobile, Web and Console, in the member list, beside the name on their messages and on the friends page. Coloured by their status there. A port of Vencord's and Equicord's PlatformIndicators and BetterDiscord's PlatformIndicators.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/platform-indicators",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "0168abad93f0f966e95daa39bff6f397f17761b909ab1ec3c90dcac6723a0e18",
+  "category": "Appearance",
+  "tags": [
+    "appearance",
+    "people",
+    "status"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "PlatformIndicators",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/platformIndicators"
+    },
+    {
+      "mod": "Equicord",
+      "name": "PlatformIndicators",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/plugins/platformIndicators"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "APlatformIndicators",
+      "url": "https://github.com/Strencher/BetterDiscordStuff/blob/d5a97612fc37abaf25b8358458d1c378748e8e54/PlatformIndicators/APlatformIndicators.plugin.js"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/platform-indicators",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.platform-indicators.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "ui.modify"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "list": "list",
+        "messages": "messages",
+        "showBots": "show_bots"
+      },
+      "Equicord": {
+        "list": "list",
+        "messages": "messages",
+        "showBots": "show_bots"
+      },
+      "BetterDiscord": {
+        "showInMemberList": "list",
+        "showInChat": "messages",
+        "showInFriendsList": "friends",
+        "ignoreBots": "show_bots"
+      }
+    },
+    "names": {
+      "Vencord": [
+        "PlatformIndicators"
+      ],
+      "Equicord": [
+        "PlatformIndicators"
+      ],
+      "BetterDiscord": [
+        "APlatformIndicators"
+      ]
+    }
+  }
+}

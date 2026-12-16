@@ -1,0 +1,37 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.spotify-share-commands",
+  "name": "Spotify Share Commands",
+  "version": "1.0.1",
+  "description": "/track shares a link to the song your linked Spotify is playing, /album and /artist share its album or artist, each with an optional message in front. A port of Vencord's SpotifyShareCommands.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/spotify-share-commands",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "e72246822555076567eab53ce5edd92178bd0b3d2d8b2e34cfd242b1f3518769",
+  "category": "Music",
+  "tags": [
+    "spotify",
+    "commands"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "SpotifyShareCommands",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/spotifyShareCommands"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/spotify-share-commands",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.spotify-share-commands.webp",
+  "permissions": {
+    "capabilities": [
+      "spotify.control",
+      "messages.send"
+    ],
+    "network": []
+  }
+}

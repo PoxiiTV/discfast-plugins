@@ -1,0 +1,153 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.favorite-anything",
+  "name": "Favorite Anything",
+  "version": "1.0.0",
+  "description": "Favourite any message's files, links and GIFs, or the message itself, from its menu, and send them again from a Favourites tab in the emoji picker. Sort them into folders. Yapfast already has a star on GIFs (in messages and the picker) that keeps them in your Discord favourite GIFs, and favourite emoji and stickers, so this adds only what that lacks: folders, and keeping links, files, text and whole messages. A port of Equicord's FavoriteAnything, BetterDiscord's FavoriteMedia and Equicord's GifCollections.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/favorite-anything",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "f201327e3cf48d5de7f42c9626453e54c97eb5cfddccc67739b7a36a8f042eaf",
+  "category": "Chat",
+  "tags": [
+    "picker",
+    "favourites"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "FavoriteAnything",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/favoriteAnything"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "FavoriteMedia",
+      "url": "https://betterdiscord.app/plugin/FavoriteMedia"
+    },
+    {
+      "mod": "Equicord",
+      "name": "GifCollections",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/gifCollections"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/favorite-anything",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.favorite-anything.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "servers.read",
+      "storage",
+      "messages.send",
+      "messages.attach",
+      "media.read",
+      "files.open",
+      "files.save",
+      "clipboard.write"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "FavouriteAnything"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "preventDuplicates": {
+          "to": "prevent_duplicates",
+          "accept": "on here: Favorite Anything never keeps one twice either"
+        },
+        "stopWarnings": "skip_confirm",
+        "collectionsSortType": {
+          "to": "folder_sort",
+          "how": "map",
+          "map": {
+            "1": "name",
+            "2": "created",
+            "3": "modified"
+          }
+        },
+        "collectionsSortOrder": "folder_order",
+        "localThumbnails": {
+          "note": "impossible: the tab shows buttons, not thumbnails; a plugin's picker tab has no picture cells. needs-host-API: picker tab pictures"
+        },
+        "itemPrefix": {
+          "note": "not needed: the tab lists favourites under their folder's name; no prefixes"
+        },
+        "collectionPrefix": {
+          "note": "not needed: see itemPrefix"
+        },
+        "onlyShowCollections": {
+          "note": "impossible: Yapfast's GIF picker tabs are its own; the plugin has one tab. needs-host-API: hide native picker tabs"
+        },
+        "showCopyImageLink": "copy_button",
+        "defaultEmptyCollectionImage": {
+          "note": "impossible: no thumbnails in a plugin's picker tab. needs-host-API: picker tab pictures"
+        }
+      },
+      "BetterDiscord": {
+        "hideUnsortedMedias": {
+          "note": "not needed: every favourite is in exactly one folder, the tab shows them by folder"
+        },
+        "hideThumbnail": {
+          "note": "impossible: no thumbnails (see Equicord localThumbnails)"
+        },
+        "allowCaching": {
+          "note": "impossible: no previews to cache"
+        },
+        "mediaVolume": {
+          "note": "impossible: no media preview in the tab. needs-host-API: picker tab media preview"
+        },
+        "maxMediasPerPage": {
+          "note": "mapped: Most favourites kept (most); the tab lists them by folder without pages"
+        },
+        "gif.enabled": {
+          "note": "built in: Yapfast keeps favourite GIFs itself (the star in the GIF picker)"
+        },
+        "gif.alwaysSendInstantly": {
+          "to": "click",
+          "accept": "one Choosing a favourite setting for every kind (insert or send), not one per type"
+        },
+        "gif.alwaysUploadFile": {
+          "note": "mapped: files (a favourited file is sent again as a file)"
+        },
+        "image.enabled": {
+          "note": "mapped: files (pictures are favourites of the one list)"
+        },
+        "image.alwaysSendInstantly": {
+          "note": "mapped: click (one setting for every kind)"
+        },
+        "image.alwaysUploadFile": {
+          "note": "mapped: files"
+        },
+        "video.enabled": {
+          "note": "mapped: files"
+        },
+        "video.alwaysSendInstantly": {
+          "note": "mapped: click"
+        },
+        "video.alwaysUploadFile": {
+          "note": "mapped: files"
+        },
+        "audio.enabled": {
+          "note": "mapped: files"
+        },
+        "file.enabled": {
+          "note": "mapped: files"
+        },
+        "file.alwaysSendInstantly": {
+          "note": "mapped: click"
+        },
+        "file.alwaysUploadFile": {
+          "note": "mapped: files"
+        }
+      }
+    }
+  }
+}

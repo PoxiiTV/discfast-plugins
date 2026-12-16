@@ -1,0 +1,68 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.instant-screenshare",
+  "name": "Instant Screenshare",
+  "version": "1.0.3",
+  "description": "Starts a screenshare as soon as you join a call, or on a key of your own. Yapfast has no screen-picker setting to give it, so it shares what you picked last (on Wayland the system asks each time). A port of Equicord's InstantScreenshare. Similar: Shortcut Screenshare Screen.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/instant-screenshare",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "c8d15897b804e2795c835f0ddff98fdc0a887b6ed385629556a7dd9c589cbfef",
+  "category": "Voice",
+  "tags": [
+    "voice",
+    "screenshare",
+    "automation"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "InstantScreenshare",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/instantScreenshare"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/instant-screenshare",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.instant-screenshare.webp",
+  "permissions": {
+    "capabilities": [
+      "keybinds",
+      "servers.read",
+      "storage",
+      "voice.read",
+      "voice.control",
+      "voice.screen",
+      "voice.camera"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "InstantScreenshare"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "includeVideoDevices": {
+          "note": "mapped: source_kind = camera (What to share)"
+        },
+        "autoMute": {
+          "note": "impossible: no call mutes your own microphone. needs-host-API: voice.set_self_mute"
+        },
+        "autoDeafen": {
+          "note": "impossible: needs-host-API: voice.set_self_deafen"
+        },
+        "instantScreenshare": "instant_screenshare",
+        "keybindScreenshare": "keybind_screenshare",
+        "focusDiscord": {
+          "note": "impossible: a plugin can't read whether Yapfast is focused at a keybind. needs-host-API: app focus in keybind input"
+        }
+      }
+    }
+  }
+}

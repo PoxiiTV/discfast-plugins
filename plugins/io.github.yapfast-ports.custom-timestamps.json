@@ -1,0 +1,102 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.custom-timestamps",
+  "name": "Custom Timestamps",
+  "version": "1.0.0",
+  "description": "Show each message's time in a pattern of your own, different for today, yesterday, this week and older days. A port of Equicord's CustomTimestamps and BetterDiscord's CompleteTimestamps; the 12/24-hour clock, seconds and date order are already in Settings > Messages.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/custom-timestamps",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "ed082300cc57ce9cd3924a4549b12eb26be85338701bc36e39d10ef8b4eb901d",
+  "category": "Chat",
+  "tags": [
+    "messages",
+    "time",
+    "appearance"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "CustomTimestamps",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/customTimestamps"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "CompleteTimestamps",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/blob/3c99898d89d6516a03f66023d896262e2f438ea1/Plugins/CompleteTimestamps/CompleteTimestamps.plugin.js"
+    },
+    {
+      "mod": "Vencord",
+      "name": "DontRoundMyTimestamps",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/dontRoundMyTimestamps"
+    },
+    {
+      "mod": "Vencord",
+      "name": "ReplyTimestamp",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/replyTimestamp"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/custom-timestamps",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.custom-timestamps.webp",
+  "permissions": {
+    "capabilities": [
+      "ui.modify"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "CustomTimestamps"
+      ],
+      "BetterDiscord": [
+        "CompleteTimestamps"
+      ]
+    },
+    "settings": {
+      "BetterDiscord": {
+        "settings.places.chat": "chat",
+        "settings.places.embed": "embed",
+        "settings.places.markup": "markup",
+        "settings.places.auditLogs": "audit_logs",
+        "settings.tooltips.chat": "chat",
+        "settings.tooltips.edit": "edit",
+        "settings.tooltips.markup": "markup",
+        "settings.dates.timestampDate": "timestamp_date",
+        "settings.dates.tooltipDate": "tooltip_date",
+        "places.chat": {
+          "note": "mapped: the four patterns (a message's time on its author line)"
+        },
+        "places.embed": {
+          "note": "impossible: no hook on embed times. needs-host-API: ui.time_options for embeds"
+        },
+        "places.markup": {
+          "note": "impossible: Discord's <t:...> stamps aren't reachable. needs-host-API: ui.time_options for markup stamps"
+        },
+        "places.auditLogs": {
+          "note": "impossible: no audit log hook. needs-host-API: audit log slot"
+        },
+        "tooltips.chat": {
+          "note": "impossible: needs-host-API: ui.time_options tooltip pattern"
+        },
+        "tooltips.edit": {
+          "note": "impossible: see tooltips.chat"
+        },
+        "tooltips.markup": {
+          "note": "impossible: see places.markup"
+        },
+        "dates.timestampDate": {
+          "note": "mapped: the four patterns (today, yesterday, the six days before, older)"
+        },
+        "dates.tooltipDate": {
+          "note": "impossible: see tooltips.chat"
+        }
+      }
+    }
+  }
+}

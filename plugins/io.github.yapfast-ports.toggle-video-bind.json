@@ -1,0 +1,63 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.toggle-video-bind",
+  "name": "Toggle Video Bind",
+  "version": "1.0.1",
+  "description": "Adds a key you choose for turning your camera on and off in a call, in Settings > Keybinds (Yapfast has one for mute and deafen but none for the camera). A port of Equicord's ToggleVideoBind.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/toggle-video-bind",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "96af84e0cf50dce047e5d3e80fb6b8761abbc5abb689fb810e3a968848c3e3b3",
+  "category": "Voice",
+  "tags": [
+    "voice",
+    "camera",
+    "keybind"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ToggleVideoBind",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/toggleVideoBind"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/toggle-video-bind",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.toggle-video-bind.webp",
+  "permissions": {
+    "capabilities": [
+      "keybinds",
+      "voice.read",
+      "voice.control",
+      "voice.camera"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "ToggleVideoBind"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "keyBind": {
+          "note": "built in: the key is bound in Settings > Keybinds (a Yapfast keybind, with its own modifiers)"
+        },
+        "reqCtrl": {
+          "note": "built in: see keyBind"
+        },
+        "reqShift": {
+          "note": "built in: see keyBind"
+        },
+        "reqAlt": {
+          "note": "built in: see keyBind"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.more-quick-reactions",
+  "name": "More Quick Reactions",
+  "version": "1.0.0",
+  "description": "One-click reactions of your own choosing: the first two on a message's hover bar and up to four more as rows in its menu. Reacting again with the same emoji takes yours back. A port of Vencord's MoreQuickReactions.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/more-quick-reactions",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "6b42da8e244d5bec5f204b9d045e4c04474d7985fb3f2212b884a624f28c6187",
+  "category": "Chat",
+  "tags": [
+    "reactions",
+    "hover bar"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "MoreQuickReactions",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/moreQuickReactions"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/more-quick-reactions",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.more-quick-reactions.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.send",
+      "servers.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "reactionCount": "reaction_count"
+      }
+    }
+  }
+}

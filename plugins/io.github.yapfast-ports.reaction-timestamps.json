@@ -1,0 +1,47 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.reaction-timestamps",
+  "name": "Reaction Timestamps",
+  "version": "1.0.1",
+  "description": "Remembers when each reaction was added while Yapfast is open and shows it: a Reaction times row on a message's menu opens a list of each person's reaction, their name, username and the time (\"ada at 29 Nov 2026, 01:02:03\"). Only reactions added while Yapfast was open have a time, as in the original. A port of Equicord's ReactionTimestamps.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/reaction-timestamps",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "8fdb95ade4fea7f7158b9a46b4e7fca5753ed5b4fc7657d9eadb4e4daa7c0fc0",
+  "category": "Chat",
+  "tags": [
+    "reactions",
+    "chat",
+    "time"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ReactionTimestamps",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/reactionTimestamps"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/reaction-timestamps",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.reaction-timestamps.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "people.read",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "ReactionTimestamps"
+      ]
+    },
+    "settings": {}
+  }
+}

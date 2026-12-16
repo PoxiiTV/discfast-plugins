@@ -1,0 +1,80 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.custom-rpc",
+  "name": "Custom RPC",
+  "version": "1.0.0",
+  "description": "Show any activity you like on your profile: playing, streaming, listening to, watching or competing in a name of your choosing, with two lines of detail, a timer, a party size, pictures and up to two link buttons. Turn it on and off with /rpc. A port of Vencord's CustomRPC.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/custom-rpc",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "3562e9ec9877be8f38a2381362c945eb7cd07ef2a21501b288fc837244229952",
+  "category": "Profile",
+  "tags": [
+    "activity",
+    "presence"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "CustomRPC",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/customRPC"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/custom-rpc",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.custom-rpc.webp",
+  "permissions": {
+    "capabilities": [
+      "activity.set",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "enablePresence": "on",
+        "appID": "app_id",
+        "appName": "name",
+        "details": "details",
+        "state": "state",
+        "type": {
+          "to": "kind",
+          "how": "map",
+          "map": {
+            "0": "playing",
+            "1": "streaming",
+            "2": "listening",
+            "3": "watching",
+            "5": "competing"
+          }
+        },
+        "streamLink": "stream_url",
+        "timestampMode": {
+          "to": "timer",
+          "how": "map",
+          "map": {
+            "0": "none",
+            "1": "since_start",
+            "2": "time",
+            "3": "custom"
+          }
+        },
+        "imageBig": "large_image",
+        "imageBigTooltip": "large_text",
+        "imageSmall": "small_image",
+        "imageSmallTooltip": "small_text",
+        "buttonOneText": "button1",
+        "buttonOneURL": "url1",
+        "buttonTwoText": "button2",
+        "buttonTwoURL": "url2",
+        "partySize": "party_size",
+        "partyMaxSize": "party_max"
+      }
+    }
+  }
+}

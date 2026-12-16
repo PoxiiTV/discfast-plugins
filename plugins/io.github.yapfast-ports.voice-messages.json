@@ -1,0 +1,64 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.voice-messages",
+  "name": "Voice Messages",
+  "version": "1.0.0",
+  "description": "A Record button beside the composer, and a keybind, that record your microphone and send it as a real Discord voice message with its waveform and length, straight away or after you confirm. A port of Vencord's and BetterDiscord's VoiceMessages.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/voice-messages",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "88eaf8d7f9b02f6bd511804921f2488987d46e4d6244672e2902287f9798b3e7",
+  "category": "Chat",
+  "tags": [
+    "voice",
+    "microphone"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "VoiceMessages",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/voiceMessages"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "VoiceMessages",
+      "url": "https://betterdiscord.app/plugin/VoiceMessages"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/voice-messages",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.voice-messages.webp",
+  "permissions": {
+    "capabilities": [
+      "microphone",
+      "messages.send",
+      "keybinds",
+      "servers.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "noiseSuppression": {
+          "note": "impossible: microphone.start takes no processing options. needs-host-API: microphone.start noise_suppression"
+        },
+        "echoCancellation": {
+          "note": "impossible: needs-host-API: microphone.start echo_cancellation"
+        }
+      },
+      "BetterDiscord": {
+        "skipMetadata": {
+          "note": "not needed: the waveform and length are worked out by the plugin in no time"
+        },
+        "screenSharing": {
+          "note": "built in: a voice message's file is saved from Yapfast's own attachment menu"
+        }
+      }
+    }
+  }
+}

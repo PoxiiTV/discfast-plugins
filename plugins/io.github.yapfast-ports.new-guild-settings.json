@@ -1,0 +1,61 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.new-guild-settings",
+  "name": "New Server Settings",
+  "version": "1.0.0",
+  "description": "Mutes every server you join the moment you join it, always or for a while, so a new server never pings you before you've chosen to hear from it. A port of Vencord's NewGuildSettings.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/new-guild-settings",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "5d40a662ed1281f2f8e9816ecc0098ee430ad1e92e2c9f47d6e582d6b8748a41",
+  "category": "Servers",
+  "tags": [
+    "servers",
+    "notifications"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "NewGuildSettings",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/newGuildSettings"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/new-guild-settings",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.new-guild-settings.webp",
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "notifications.manage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "messages": {
+          "note": "impossible: no call sets a server's notification level. needs-host-API: discord.set_notification_level"
+        },
+        "everyone": {
+          "note": "impossible: needs-host-API: discord.set_suppress_everyone"
+        },
+        "role": {
+          "note": "impossible: needs-host-API: discord.set_suppress_roles"
+        },
+        "highlights": {
+          "note": "impossible: needs-host-API: discord.set_suppress_highlights"
+        },
+        "events": {
+          "note": "impossible: needs-host-API: discord.set_mute_events"
+        },
+        "showAllChannels": {
+          "note": "impossible: needs-host-API: discord.set_show_all_channels"
+        }
+      }
+    }
+  }
+}

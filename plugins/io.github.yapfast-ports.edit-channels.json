@@ -1,0 +1,56 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.edit-channels",
+  "name": "Edit Channels",
+  "version": "1.1.0",
+  "description": "Rename a channel, a category or a DM for your own eyes, and give it a colour. Right-click it and choose Local channel settings, or pick one on the plugin's page. The new name shows in the sidebar and for the channel's mentions in messages; Discord and everyone else keep seeing the real one, and Reset takes it back. A port of BetterDiscord's EditChannels.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/edit-channels",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "e56d7bc512453597889de340c999cbb44782fa04cfb545a702e96c8f4fb9662f",
+  "category": "Servers",
+  "tags": [
+    "channels",
+    "local",
+    "menus"
+  ],
+  "ported_from": [
+    {
+      "mod": "BetterDiscord",
+      "name": "EditChannels",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/tree/a0bc89713a2a92af1a1f42311c3442d56269cc4d/Plugins/EditChannels"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/edit-channels",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.edit-channels.webp",
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "messages.read",
+      "messages.filter",
+      "channels.decorate",
+      "ui.modify",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "BetterDiscord": {
+        "settings.general.changeChannelIcon": "change_channel_icon",
+        "settings.places.channelList": "channel_list",
+        "settings.places.mentions": "mentions"
+      }
+    },
+    "names": {
+      "BetterDiscord": [
+        "EditChannels"
+      ]
+    }
+  }
+}

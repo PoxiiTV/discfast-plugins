@@ -1,0 +1,40 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.copy-file-contents",
+  "name": "Copy File Contents",
+  "version": "1.0.0",
+  "description": "A Copy File Contents row on the menu of a message with a file, which copies a text file's contents to your clipboard without downloading it: source code, logs, JSON, subtitles and the rest. A message with several text files asks which. It can show the file first, turn Windows line endings into plain ones, and copy other files too, as text or as base64. A port of Vencord's CopyFileContents.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/copy-file-contents",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "5806512c5816cac99ad8612ce654e0a62d3299a5512cbc675c215310ae7c587e",
+  "category": "Utility",
+  "tags": [
+    "files",
+    "attachments",
+    "clipboard"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "CopyFileContents",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/copyFileContents"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/copy-file-contents",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.copy-file-contents.webp",
+  "permissions": {
+    "capabilities": [
+      "clipboard.write",
+      "messages.read",
+      "media.read",
+      "servers.read"
+    ],
+    "network": []
+  }
+}

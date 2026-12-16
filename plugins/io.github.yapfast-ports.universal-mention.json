@@ -1,0 +1,41 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.universal-mention",
+  "name": "Universal Mention",
+  "version": "1.0.0",
+  "description": "Mention anyone you have seen on Yapfast, whether or not they can read the channel: a /mention command that finds people by name or id, and @id turned into a real mention. A port of Equicord's UniversalMention.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/universal-mention",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "fc41a04e846aaf3ae94a7e9eb0be7b8076e42d0fc9efdf6b9794f5412ba7b04f",
+  "category": "Chat",
+  "tags": [
+    "mentions",
+    "composer"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "UniversalMention",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/universalMention"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/universal-mention",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.universal-mention.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "messages.read",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {}
+  }
+}

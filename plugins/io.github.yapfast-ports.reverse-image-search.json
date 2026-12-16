@@ -1,0 +1,129 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.reverse-image-search",
+  "name": "Reverse Image Search",
+  "version": "1.0.0",
+  "description": "A Search row on a picture's, a sticker's, a person's avatar's and a server's menu that looks the picture up on reverse image search engines: Google Lens, Yandex, SauceNAO, IQDB, Bing, TinEye and ImgOps from the start, Google Images, Baidu, Sogou, KarmaDecay, trace.moe and ascii2d to turn on, and any of your own. Pick one from a list, open them all, or go straight to one. Heads up: the engine you open is sent the picture's Discord address, which anyone with it can open until it expires. A port of Vencord's ReverseImageSearch and the search of BetterDiscord's ImageUtilities.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/reverse-image-search",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "3b3872db6b869f14e1a8a64d0e5d9872ab13ef558e8b617b9992ebb2f8d9ea77",
+  "category": "Media",
+  "tags": [
+    "images",
+    "search",
+    "menus"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ReverseImageSearch",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/reverseImageSearch"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "ImageUtilities",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/tree/master/Plugins/ImageUtilities"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/reverse-image-search",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.reverse-image-search.webp",
+  "permissions": {
+    "capabilities": [
+      "open.app",
+      "messages.read",
+      "servers.read",
+      "people.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "BetterDiscord": {
+        "places.userAvatars": "user_avatars",
+        "places.guildIcons": "server_icons",
+        "places.emojis": "custom_emojis",
+        "engines.GoogleLens": "google_lens",
+        "engines.Yandex": "yandex",
+        "engines.SauceNAO": "saucenao",
+        "engines.IQDB": "iqdb",
+        "engines.Bing": "bing",
+        "engines.TinEye": "tineye",
+        "engines.ImgOps": "imgops",
+        "engines.Google": {
+          "to": "google",
+          "accept": "see engines.Baidu"
+        },
+        "engines.Baidu": {
+          "to": "baidu",
+          "accept": "Vencord's seven engines are on from the start; ImageUtilities' extra engines can be turned on"
+        },
+        "engines.Sogou": {
+          "to": "sogou",
+          "accept": "see engines.Baidu"
+        },
+        "engines.Reddit": {
+          "to": "karmadecay",
+          "accept": "see engines.Baidu"
+        },
+        "engines.WhatAnime": {
+          "to": "tracemoe",
+          "accept": "see engines.Baidu"
+        },
+        "general.nsfwMode": {
+          "note": "mapped: the Image Utilities port (nsfw_mode) and the Blur NSFW port"
+        },
+        "viewerSettings.zoomMode": {
+          "note": "mapped: the Image Utilities port (zoom_mode)"
+        },
+        "viewerSettings.galleryMode": {
+          "note": "mapped: the Image Utilities port (gallery_mode)"
+        },
+        "viewerSettings.details": {
+          "note": "mapped: the Image Utilities port (details)"
+        },
+        "zoomSettings.pixelMode": {
+          "note": "mapped: the Image Utilities port (pixel_mode)"
+        },
+        "zoomSettings.clickMode": {
+          "note": "impossible: see the Image Utilities port"
+        },
+        "zoomSettings.lensSize": {
+          "note": "impossible: see the Image Utilities port"
+        },
+        "zoomSettings.zoomLevel": {
+          "note": "mapped: the Image Utilities port (zoom_level)"
+        },
+        "zoomSettings.zoomSpeed": {
+          "note": "impossible: see the Image Utilities port"
+        },
+        "rescaleSettings.messages": {
+          "note": "impossible: see the Image Utilities port (no hook on message pictures)"
+        },
+        "rescaleSettings.imageViewer": {
+          "note": "mapped: the Image Utilities port (viewer_resize)"
+        },
+        "rescaleSettings.rescaleEmbeds": {
+          "note": "impossible: see the Image Utilities port"
+        },
+        "detailsSettings.tooltip": {
+          "note": "impossible: see the Image Utilities port"
+        },
+        "detailsSettings.tooltipDelay": {
+          "note": "impossible: see the Image Utilities port"
+        },
+        "places.groupIcons": {
+          "note": "impossible: rooms.get has no group DM icon. needs-host-API: group DM icon"
+        },
+        "places.streamPreviews": {
+          "note": "impossible: stream menus aren't drawn for plugins. needs-host-API: stream preview menu"
+        }
+      }
+    }
+  }
+}

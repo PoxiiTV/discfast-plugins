@@ -1,0 +1,50 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.more-commands",
+  "name": "More Commands",
+  "version": "1.0.0",
+  "description": "Slash commands for dice, coins, choices, a magic 8-ball, random numbers, cat and dog pictures, text transforms, mock, uwu, Morse code, script letters, kaomoji faces, word counts and the time. A port of Equicord's MoreCommands.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/more-commands",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "0b2334760433fa5fabc7ab013c28a5fb1ec9d1f66882944791620b445b791a40",
+  "category": "Fun",
+  "tags": [
+    "commands",
+    "fun"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "MoreCommands",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/moreCommands"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/more-commands",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.more-commands.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "messages.send",
+      "network"
+    ],
+    "network": [
+      "api.thecatapi.com",
+      "api.thedogapi.com"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "uwuEverything": {
+          "note": "impossible: rewriting every message you read needs a replace-text decoration. needs-host-API: replace-text decoration"
+        }
+      }
+    }
+  }
+}

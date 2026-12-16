@@ -1,0 +1,98 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.friend-notifications",
+  "name": "Friend Notifications",
+  "version": "1.0.0",
+  "description": "Tells you when the people you pick come online, go idle, go do-not-disturb or go offline, as a system notification, a toast or both, with your own words. Pick people from their menu or list their IDs in settings. A port of BetterDiscord's FriendNotifications.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/friend-notifications",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "16f97749b4b50183230373859db4358a09224e1018dda0ead6a986db2aaad061",
+  "category": "Notifications",
+  "tags": [
+    "presence",
+    "friends"
+  ],
+  "ported_from": [
+    {
+      "mod": "BetterDiscord",
+      "name": "FriendNotifications",
+      "url": "https://betterdiscord.app/plugin/FriendNotifications"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/friend-notifications",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.friend-notifications.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "notifications",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "BetterDiscord": {
+        "general.showTimestamp": "show_timestamp",
+        "notificationStrings.online": {
+          "to": "words_online",
+          "accept": "empty means the one Message template; the original fills each with the same words"
+        },
+        "notificationStrings.idle": {
+          "to": "words_idle",
+          "accept": "see notificationStrings.online"
+        },
+        "notificationStrings.dnd": {
+          "to": "words_dnd",
+          "accept": "see notificationStrings.online"
+        },
+        "notificationStrings.offline": {
+          "to": "words_offline",
+          "accept": "see notificationStrings.online"
+        },
+        "general.addOnlineCount": {
+          "note": "impossible: no slot on the server rail for a counter. needs-host-API: rail slot"
+        },
+        "general.muteOnDND": {
+          "note": "impossible: a plugin can't read your own status. needs-host-API: account.me status"
+        },
+        "general.openOnClick": {
+          "note": "impossible: a toast click can open a room, but rooms.list gives no DM recipient, so a person's DM can't be found. needs-host-API: discord.open_dm or recipient on DM rooms"
+        },
+        "choices.toastPosition": {
+          "note": "built in: toasts are placed by Yapfast's own toast setting"
+        },
+        "notificationStrings.playing": {
+          "note": "impossible: presence events carry statuses only, not activities. needs-host-API: activities on presence"
+        },
+        "notificationStrings.listening": {
+          "note": "impossible: see notificationStrings.playing"
+        },
+        "notificationStrings.streaming": {
+          "note": "impossible: see notificationStrings.playing"
+        },
+        "notificationStrings.screensharing": {
+          "note": "impossible: see notificationStrings.playing"
+        },
+        "notificationStrings.login": {
+          "note": "mapped: words_online (the original's Login is the online message)"
+        },
+        "notificationStrings.custom": {
+          "note": "impossible: custom statuses aren't given on presence. needs-host-API: custom status on presence"
+        },
+        "dates.logDate": {
+          "note": "dropped: the timelog (/friend-notifications) shows the time of day in Yapfast's format"
+        },
+        "amounts.toastTime": "toast_seconds",
+        "amounts.checkInterval": {
+          "note": "not needed: Yapfast sends presence events, nothing polls"
+        }
+      }
+    }
+  }
+}

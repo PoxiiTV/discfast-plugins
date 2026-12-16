@@ -1,0 +1,50 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.show-badges-in-chat",
+  "name": "Show Badges In Chat",
+  "version": "2.0.1",
+  "description": "Shows a person's badges beside their name in chat, the member list and the DM list: Discord's profile badges (Nitro, HypeSquad, Early Supporter and the rest) and the Vencord and Equicord donor and contributor badges, each kind shown or hidden and put in order. A port of Equicord's and BetterDiscord's ShowBadgesInChat.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/show-badges-in-chat",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "c27304a9b92a397bef433e135bc2992247394e0b8a5d1e437d7b3aa4d6585b60",
+  "category": "Appearance",
+  "tags": [
+    "badges",
+    "profile"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ShowBadgesInChat",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/showBadgesInChat"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "ShowBadgesInChat",
+      "url": "https://betterdiscord.app/plugin/ShowBadgesInChat"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/show-badges-in-chat",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.show-badges-in-chat.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "servers.read",
+      "channels.decorate",
+      "storage",
+      "network",
+      "images.web"
+    ],
+    "network": [
+      "badges.vencord.dev",
+      "badge.equicord.org",
+      "equicord.org"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.silence-users",
+  "name": "Silence Users",
+  "version": "1.0.0",
+  "description": "Silences the pop-ups and sounds of chosen people's messages without blocking them: pick the people by name or from their menu, whether it is every notification or only their mentions of you, whether DMs count too, and which servers, channels and DMs it covers. A port of Equicord's SilenceUsers.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/silence-users",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "162c394b6282a2ed2b9e08eb878e37692d120769c453ef37f7b019cb7ae78d4e",
+  "category": "Notifications",
+  "tags": [
+    "notifications",
+    "people",
+    "sounds"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "SilenceUsers",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/silenceUsers"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "NotificationWhitelist",
+      "url": "https://github.com/deathbyprograms/BetterDiscordAddons/blob/41e0911b8c317c589abc702b34d9d5b4af8a0b22/dist/NotificationWhitelist/NotificationWhitelist.plugin.js"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/silence-users",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.silence-users.webp",
+  "permissions": {
+    "capabilities": [
+      "notifications.intercept",
+      "storage",
+      "servers.read",
+      "people.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "SilenceUsers"
+      ],
+      "BetterDiscord": [
+        "NotificationWhitelist"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "mutedUserIds": {
+          "note": "page: people picked by name and avatar on the plugin's page (and a person's menu row)"
+        }
+      },
+      "BetterDiscord": {
+        "enableWhitelisting": {
+          "note": "mapped: the picked people are the list; what (everything or mentions) says what is silenced"
+        },
+        "filterDMs": {
+          "to": "in_dms",
+          "accept": "on here: Equicord's SilenceUsers silences a person's DMs too"
+        },
+        "allowNonMessageNotifications": {
+          "note": "not needed: only message notifications pass through notification_pre_show; nothing else is touched"
+        }
+      }
+    }
+  }
+}

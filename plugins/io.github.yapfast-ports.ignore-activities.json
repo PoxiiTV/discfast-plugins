@@ -1,0 +1,56 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.ignore-activities",
+  "name": "Ignore Activities",
+  "version": "1.0.0",
+  "description": "Keeps activities off your status. Ignore a whole kind (playing, streaming, listening, watching, competing) or single games and apps, from the list of what Yapfast has seen you run, with a filter list in Whitelist or Blacklist mode. Only what Yapfast publishes as your status is changed: a game still shows as detected. A port of Vencord's IgnoreActivities.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/ignore-activities",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "dee29a176bf19a932e5fb97bb3439d418c64e03d2f031d897d1316263e63c13c",
+  "category": "Privacy",
+  "tags": [
+    "activity",
+    "privacy",
+    "presence"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "IgnoreActivities",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/ignoreActivities"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/ignore-activities",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.ignore-activities.webp",
+  "permissions": {
+    "capabilities": [
+      "presence.write",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "IgnoreActivities"
+      ]
+    },
+    "settings": {
+      "Vencord": {
+        "listMode": "list_mode",
+        "ignorePlaying": "ignore_playing",
+        "ignoreStreaming": "ignore_streaming",
+        "ignoreListening": "ignore_listening",
+        "ignoreWatching": "ignore_watching",
+        "ignoreCompeting": "ignore_competing"
+      },
+      "Equicord": "Vencord"
+    }
+  }
+}

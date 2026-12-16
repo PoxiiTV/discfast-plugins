@@ -1,0 +1,95 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.channel-badges",
+  "name": "Channel Badges",
+  "version": "1.1.1",
+  "description": "Adds badges to channels in the channel list based on their type: Text, Voice, Category, News, Stage, Forum, Media, threads, plus Locked, NSFW and Rules. Choose which show, what they say and their colours. A port of Equicord's ChannelBadges.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/channel-badges",
+  "rev": "cc95e75faddf4bec3e4a59057d1eae2037f7afbf",
+  "sha256": "83fa418bbeac65166313abb5536c1ad8233a2faf79fa60148c9d1fbe058fbe78",
+  "category": "Servers",
+  "tags": [
+    "channels",
+    "badges",
+    "appearance"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ChannelBadges",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/channelBadges"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/channel-badges",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.channel-badges.webp",
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "channels.decorate"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "ChannelBadges"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "oneBadgePerChannel": "one_badge",
+        "showTextBadge": "show_text",
+        "showVoiceBadge": "show_voice",
+        "showCategoryBadge": "show_category",
+        "showDirectoryBadge": "show_directory",
+        "showAnnouncementThreadBadge": "show_announcement_thread",
+        "showPublicThreadBadge": "show_public_thread",
+        "showPrivateThreadBadge": "show_private_thread",
+        "showStageBadge": "show_stage",
+        "showAnnouncementBadge": "show_announcement",
+        "showForumBadge": "show_forum",
+        "showMediaBadge": "show_media",
+        "showNSFWBadge": "show_nsfw",
+        "showLockedBadge": "show_locked",
+        "showRulesBadge": "show_rules",
+        "showUnknownBadge": "show_unknown",
+        "textBadgeLabel": "label_text",
+        "voiceBadgeLabel": "label_voice",
+        "categoryBadgeLabel": "label_category",
+        "announcementBadgeLabel": "label_announcement",
+        "announcementThreadBadgeLabel": "label_announcement_thread",
+        "publicThreadBadgeLabel": "label_public_thread",
+        "privateThreadBadgeLabel": "label_private_thread",
+        "stageBadgeLabel": "label_stage",
+        "directoryBadgeLabel": "label_directory",
+        "forumBadgeLabel": "label_forum",
+        "mediaBadgeLabel": "label_media",
+        "nsfwBadgeLabel": "label_nsfw",
+        "lockedBadgeLabel": "label_locked",
+        "rulesBadgeLabel": "label_rules",
+        "unknownBadgeLabel": "label_unknown",
+        "textBadgeColor": "colour_text",
+        "voiceBadgeColor": "colour_voice",
+        "categoryBadgeColor": "colour_category",
+        "announcementBadgeColor": "colour_announcement",
+        "announcementThreadBadgeColor": "colour_announcement_thread",
+        "publicThreadBadgeColor": "colour_public_thread",
+        "privateThreadBadgeColor": "colour_private_thread",
+        "stageBadgeColor": "colour_stage",
+        "directoryBadgeColor": "colour_directory",
+        "forumBadgeColor": "colour_forum",
+        "mediaBadgeColor": "colour_media",
+        "nsfwBadgeColor": "colour_nsfw",
+        "lockedBadgeColor": "colour_locked",
+        "rulesBadgeColor": "colour_rules",
+        "unknownBadgeColor": "colour_unknown"
+      }
+    }
+  }
+}

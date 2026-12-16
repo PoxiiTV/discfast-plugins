@@ -1,0 +1,84 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.reply-ping-control",
+  "name": "Reply Ping Control",
+  "version": "1.0.0",
+  "description": "Decide which replies ping their author, person by person and server by server. Yapfast's own Settings > Messages switch and the reply bar's @ already set one default; this adds lists on top: people, and roles, you never or always ping when you reply, replies to bots and to yourself, and people whose replies to you stay quiet (no pop-up, no sound), and where it works (servers, channels, DMs), with the lists picked by name. A port of Vencord's NoReplyMention and Equicord's ReplyPingControl, trimmed to what Yapfast doesn't do itself.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/reply-ping-control",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "b17a2c4372d1d48eb79c0b7269f2957fd1c1145fce5d5cfb3609e83a3f70d8f3",
+  "category": "Chat",
+  "tags": [
+    "notifications",
+    "replies",
+    "mentions"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "NoReplyMention",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/noReplyMention"
+    },
+    {
+      "mod": "Equicord",
+      "name": "ReplyPingControl",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/replyPingControl"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/reply-ping-control",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.reply-ping-control.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "notifications.intercept",
+      "messages.read",
+      "people.read",
+      "servers.read",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "NoReplyMention"
+      ],
+      "Equicord": [
+        "ReplyPingControl"
+      ]
+    },
+    "settings": {
+      "Vencord": {
+        "userList": {
+          "note": "page: Never ping / Always ping these people, picked by name"
+        },
+        "roleList": {
+          "note": "page: the role lists, picked by name"
+        },
+        "shouldPingListed": {
+          "note": "mapped: two lists (never, always) plus others (replies to everyone not listed)"
+        },
+        "inverseShiftReply": {
+          "note": "built in: Yapfast has no shift-click Reply; the reply bar's @ switch flips one reply"
+        }
+      },
+      "Equicord": {
+        "alwaysPingOnReply": {
+          "note": "impossible: forcing a ping on an incoming reply needs a hook that can add mentions; notification_pre_show can only keep a notification back. needs-host-API: message_pre_show hook with mentions"
+        },
+        "replyPingWhitelist": {
+          "note": "impossible: see alwaysPingOnReply"
+        },
+        "replyPingBlacklist": {
+          "note": "page: Don't notify me of their replies (people picked by name)"
+        }
+      }
+    }
+  }
+}

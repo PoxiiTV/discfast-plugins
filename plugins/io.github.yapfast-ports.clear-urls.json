@@ -1,0 +1,57 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.clear-urls",
+  "name": "ClearURLs",
+  "version": "1.0.1",
+  "description": "Adds to the tracking removal Yapfast already does (utm_ tags, fbclid, gclid and the like, under Settings > Messages): ClearURLs' rules for 205 sites, referral tags, redirect links, and parameters of your own to always keep or remove, with a choice of where it works. The rule list is ClearURLs' own, fetched from GitHub each time the plugin starts, as Vencord's does. A port of Vencord's and Equicord's ClearURLs and BetterDiscord's LinkCleaner, trimmed to what Yapfast doesn't do itself.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/clear-urls",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "b635aed49e7a56fc62a94fa2dc1826f008f4b6d25eeaaac081c172911c049b15",
+  "category": "Chat",
+  "tags": [
+    "privacy",
+    "links",
+    "composer"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ClearURLs",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/clearURLs"
+    },
+    {
+      "mod": "Equicord",
+      "name": "ClearURLs",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/clearURLs"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "LinkCleaner",
+      "url": "https://github.com/zrodevkaan/BDPlugins/tree/main/Plugins/LinkCleaner"
+    },
+    {
+      "mod": "ClearURLs",
+      "name": "ClearURLs rules",
+      "url": "https://github.com/ClearURLs/Rules"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/clear-urls",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.clear-urls.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "servers.read",
+      "storage",
+      "network"
+    ],
+    "network": [
+      "raw.githubusercontent.com"
+    ]
+  }
+}

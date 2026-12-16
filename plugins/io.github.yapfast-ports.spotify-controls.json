@@ -1,0 +1,92 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.spotify-controls",
+  "name": "Spotify Controls",
+  "version": "1.0.1",
+  "description": "Adds a Spotify player above the account panel: the song's cover, title, artists and album, a seek bar, and shuffle, previous, play, next and repeat, as Vencord's SpotifyControls. Control needs Spotify Premium.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/spotify-controls",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "fa5d4d510bff5be8224457d841374dbb878e61bdf2be91a485a3a5bf9a560651",
+  "category": "Music",
+  "tags": [
+    "spotify",
+    "account panel",
+    "player"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "SpotifyControls",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/spotifyControls"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "SpotifyControls",
+      "url": "https://betterdiscord.app/plugin/SpotifyControls"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/spotify-controls",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.spotify-controls.webp",
+  "permissions": {
+    "capabilities": [
+      "spotify.control",
+      "keybinds",
+      "window.title",
+      "images.web",
+      "open.app",
+      "clipboard.write"
+    ],
+    "network": [
+      "i.scdn.co"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "useSpotifyUris": "use_spotify_uris",
+        "previousButtonRestartsTrack": "previous_button_restarts_track",
+        "hoverControls": {
+          "note": "impossible: Yapfast can't show a part only while the pointer is over it. needs-host-API: hover-only cells"
+        }
+      },
+      "BetterDiscord": {
+        "general.addBy": {
+          "to": "add_by",
+          "accept": "off as Vencord's player hides 'by' and 'on'"
+        },
+        "general.addTimeline": "seek",
+        "general.hideDisabled": "hide_disabled",
+        "general.doubleBack": "previous_button_restarts_track",
+        "general.addActivityButton": {
+          "note": "impossible: a plugin can't turn activity sharing on or off. needs-host-API: discord.set_activity_sharing"
+        },
+        "general.addByOn": {
+          "to": "add_by",
+          "accept": "off as Vencord's player hides them"
+        },
+        "buttons.share": {
+          "to": "share",
+          "accept": "BD's per-button string (small/big player) became a switch"
+        },
+        "buttons.shuffle": {
+          "to": "shuffle",
+          "accept": "see buttons.share"
+        },
+        "buttons.repeat": {
+          "to": "repeat",
+          "accept": "see buttons.share"
+        },
+        "buttons.volume": {
+          "to": "volume",
+          "accept": "see buttons.share"
+        }
+      }
+    }
+  }
+}

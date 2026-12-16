@@ -1,0 +1,94 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.fake-nitro",
+  "name": "Fake Nitro",
+  "version": "1.0.0",
+  "description": "Shows fake emoji and sticker links as real emoji and stickers (the receiving side; sending them waits on the host). A port of Vencord's FakeNitro.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/fake-nitro",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "9bfaaae7c2266975311f473941f798fde06703d4e81de68da888ca2d0d2cca0f",
+  "category": "Chat",
+  "tags": [
+    "emotes",
+    "chat",
+    "appearance"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "FakeNitro",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/fakeNitro"
+    },
+    {
+      "mod": "Equicord",
+      "name": "FakeNitro",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/plugins/fakeNitro"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/fake-nitro",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.fake-nitro.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "messages.filter",
+      "messages.intercept"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "enableEmojiBypass": "enable_emoji_bypass",
+        "emojiSize": {
+          "to": "emoji_size",
+          "accept": "the original is a select of mediaSizes (16 to 1024 px) defaulting to DEFAULT_EMOJI_SIZE, 48: the same here"
+        },
+        "transformEmojis": "transform_emojis",
+        "enableStickerBypass": "enable_sticker_bypass",
+        "stickerSize": {
+          "to": "sticker_size",
+          "accept": "the original is a select of mediaSizes (16 to 1024 px) defaulting to DEFAULT_STICKER_SIZE, 160: the same here"
+        },
+        "transformStickers": "transform_stickers",
+        "transformCompoundSentence": "transform_compound_sentence",
+        "enableStreamQualityBypass": {
+          "note": "Yapfast's Go Live has no Nitro limit to bypass"
+        },
+        "useHyperLinks": {
+          "to": "use_emoji_hyper_links",
+          "accept": "split per kind, as Equicord's useEmojiHyperLinks and useStickerHyperLinks"
+        },
+        "hyperLinkText": "hyper_link_text",
+        "disableEmbedPermissionCheck": "disable_embed_permission_check"
+      },
+      "Equicord": {
+        "enableEmojiBypass": "enable_emoji_bypass",
+        "emojiSize": {
+          "to": "emoji_size",
+          "accept": "the original is a select of mediaSizes (16 to 1024 px) defaulting to DEFAULT_EMOJI_SIZE, 48: the same here"
+        },
+        "transformEmojis": "transform_emojis",
+        "enableStickerBypass": "enable_sticker_bypass",
+        "stickerSize": {
+          "to": "sticker_size",
+          "accept": "the original is a select of mediaSizes (16 to 1024 px) defaulting to DEFAULT_STICKER_SIZE, 160: the same here"
+        },
+        "transformStickers": "transform_stickers",
+        "transformCompoundSentence": "transform_compound_sentence",
+        "enableStreamQualityBypass": {
+          "note": "Yapfast's Go Live has no Nitro limit to bypass"
+        },
+        "hyperLinkText": "hyper_link_text",
+        "disableEmbedPermissionCheck": "disable_embed_permission_check",
+        "useEmojiHyperLinks": "use_emoji_hyper_links",
+        "useStickerHyperLinks": "use_sticker_hyper_links"
+      }
+    }
+  }
+}

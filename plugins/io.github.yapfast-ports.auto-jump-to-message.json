@@ -1,0 +1,49 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.auto-jump-to-message",
+  "name": "Auto Jump To Message",
+  "version": "1.0.0",
+  "description": "While you're in Yapfast, a message in another conversation that you'd be told about (a mention or a DM, or any message) puts up a toast that takes you there in one click, opening the conversation and showing the message. Leaves out muted servers and channels, and works everywhere except the servers and channels you pick or only in those. Yapfast already sends a desktop notification for DMs and mentions while you're away, so this adds only the in-app toast and jumping to the message. Yapfast doesn't let a plugin move the window by itself, so the jump waits for that click. A port of Equicord's AutoJumpToMessage.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/auto-jump-to-message",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "23169976d76b4e4bd59dc1be155fb871ee6975a1cd0bc5a8d8f55f683185bddd",
+  "category": "Notifications",
+  "tags": [
+    "messages",
+    "navigation",
+    "notifications"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "AutoJumpToMessage",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/autoJumpToMessage"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/auto-jump-to-message",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.auto-jump-to-message.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "people.read",
+      "servers.read",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "onlyWhenUnfocused": {
+          "note": "turned round: Yapfast's own desktop notification covers the unfocused case, so the port offers while Yapfast is in front and 'Also while Yapfast isn't in front' (when_away) adds the original's case; a plugin cannot move the window by itself (needs-host-API: discord.open_room without a gesture)"
+        }
+      }
+    }
+  }
+}

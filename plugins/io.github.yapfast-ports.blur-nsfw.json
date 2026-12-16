@@ -1,0 +1,74 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.blur-nsfw",
+  "name": "Blur NSFW",
+  "version": "1.0.0",
+  "description": "Covers the pictures and videos in age-restricted channels until you click them, as a spoiler is covered. Also any channel you list, every channel, or DMs, as you choose. A port of Vencord's and BetterDiscord's BlurNSFW.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/blur-nsfw",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "ef6ef61dbdfda330fcf74e6ba56d8e0cb64c20a3a5e7c6abe227630e1e4e905e",
+  "category": "Safety",
+  "tags": [
+    "nsfw",
+    "media"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "BlurNSFW",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/blurNsfw"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "BlurNSFW",
+      "url": "https://betterdiscord.app/plugin/BlurNSFW"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/blur-nsfw",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.blur-nsfw.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.filter",
+      "servers.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "ignoredChannels": "ignored",
+        "blurAmount": {
+          "note": "impossible: pictures get Yapfast's spoiler cover, not a blur. needs-host-API: blur decoration"
+        }
+      },
+      "BetterDiscord": {
+        "settings.blurNSFW": {
+          "to": "where",
+          "how": "map",
+          "map": {
+            "true": "nsfw"
+          }
+        },
+        "blurSize": {
+          "note": "impossible: see Vencord blurAmount"
+        },
+        "blurTime": {
+          "note": "impossible: see Vencord blurAmount"
+        },
+        "blurOnFocus": {
+          "note": "impossible: the cover lifts on a click, not on hover. needs-host-API: blur decoration"
+        },
+        "blurNSFW": {
+          "to": "where",
+          "accept": "the on/off became where pictures are covered (age-restricted channels, listed ones, everywhere)"
+        }
+      }
+    }
+  }
+}

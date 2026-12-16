@@ -1,0 +1,55 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.voice-join-messages",
+  "name": "Voice Join Messages",
+  "version": "1.0.0",
+  "description": "Tells you when your friends (or anyone) join a voice channel, and if you like when they leave or move, with who else is there: a toast you can click to open the channel, a notification or a line in the chat banner, and a chime if you want one. Only you see these messages. Friends and places are chosen from lists. A port of Equicord's VoiceJoinMessages.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/voice-join-messages",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "ade80ec478ea6bf170c554854a8430a508c0cab4bb5a3a12a812d2f213a7a423",
+  "category": "Voice",
+  "tags": [
+    "voice",
+    "friends",
+    "notifications"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "VoiceJoinMessages",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/voiceJoinMessages"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/voice-join-messages",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.voice-join-messages.webp",
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "people.read",
+      "notifications",
+      "audio.play",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "friendDirectMessages": "join",
+        "friendDirectMessagesShowMembers": "members",
+        "friendDirectMessagesShowMemberCount": "count",
+        "friendDirectMessagesSelf": "same_channel",
+        "ignoreBlockedUsers": "ignore_blocked",
+        "friendDirectMessagesSilent": {
+          "note": "mapped: notify off (the toast or banner line makes no sound; the system notification is its own switch)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.sed-enhanced",
+  "name": "Sed Enhanced",
+  "version": "1.0.0",
+  "description": "Send s/find/replace/ to edit your last message, or the one you are replying to: with a choice of separators (/ | $ # @ !), the flags g i m s, and r to switch between plain text and regular expressions. A replacement that leaves nothing deletes the message. /sed does the same from a command. Heads up: editing as you type a message goes through the permission that lets a plugin act without a click. A port of Equicord's SedEnhanced.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/sed-enhanced",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "c1d56c8840e8f81eb61fe94b5ded9087fcb4b1e37c5fd10e9e1451326a28cedd",
+  "category": "Chat",
+  "tags": [
+    "messages",
+    "editing"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "SedEnhanced",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/sedEnhanced"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/sed-enhanced",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.sed-enhanced.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "messages.read",
+      "messages.send",
+      "messages.send.background",
+      "servers.read"
+    ],
+    "network": []
+  }
+}

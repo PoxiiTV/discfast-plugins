@@ -1,0 +1,151 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.show-me-your-name",
+  "name": "Show Me Your Name",
+  "version": "1.0.0",
+  "description": "Shows any mix of a person's custom nickname, friend nickname, server nickname, display name and username as one name: pick a format or write a template such as {custom, friend, nick} [{display}] (@{user}). Choose where it shows, leave people out, and give anyone a custom nickname from their menu. A port of ShowMeYourName from Vencord, Equicord and BetterDiscord.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/show-me-your-name",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "cee729c89912cc30ad4083e7f90436db0db98e9ef0bcea1a7dbbebb3f8b1b019",
+  "category": "Appearance",
+  "tags": [
+    "names",
+    "nicknames",
+    "usernames"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ShowMeYourName",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/showMeYourName"
+    },
+    {
+      "mod": "Equicord",
+      "name": "ShowMeYourName",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/showMeYourName"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "ShowMeYourName",
+      "url": "https://betterdiscord.app/plugin/ShowMeYourName"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/show-me-your-name",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.show-me-your-name.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "mode": {
+          "to": "format",
+          "map": {
+            "user-nick": "user_nick",
+            "nick-user": "nick_user",
+            "user": "user",
+            "nick": "nick"
+          },
+          "accept": "the default format is Equicord's (everything); Vencord's four modes are options"
+        },
+        "friendNicknames": {
+          "note": "mapped: friend_only_dms (on = Vencord's 'only in direct messages'; off = {friend} wherever Yapfast gives it)"
+        },
+        "displayNames": {
+          "note": "dropped: Yapfast gives one name per person (nickname else display name), so a format with {display} instead of {username} is the same switch"
+        },
+        "inReplies": {
+          "note": "impossible: Yapfast says nothing about a reply preview. needs-host-API: reply preview name slot"
+        }
+      },
+      "Equicord": {
+        "replies": {
+          "note": "impossible: see Vencord inReplies"
+        },
+        "typingIndicator": "typing",
+        "profilePopout": "profiles",
+        "voiceChannels": "voice",
+        "searchAutocomplete": {
+          "note": "impossible: no name slot in search suggestions. needs-host-API: search suggestion names"
+        },
+        "reactions": {
+          "note": "impossible: no name slot in the reactors list. needs-host-API: reactors list names"
+        },
+        "styleDirectMessagesList": {
+          "note": "impossible: a plugin gives one name, not styled parts; Yapfast draws it. needs-host-API: styled name parts"
+        },
+        "styleDirectMessagesMessages": {
+          "note": "impossible: see styleDirectMessagesList"
+        },
+        "styleFriendsList": {
+          "note": "impossible: see styleDirectMessagesList"
+        },
+        "styleActiveNow": {
+          "note": "impossible: see styleDirectMessagesList"
+        },
+        "discriminators": {
+          "note": "impossible: Yapfast sends no discriminator. needs-host-API: discriminator on people"
+        },
+        "hideDefaultAtSign": {
+          "note": "mapped: the formats without @ (user_nick, nick_user) and the template"
+        },
+        "truncateAllNamesWithStreamerMode": {
+          "to": "streamer",
+          "map": {
+            "True": "all",
+            "False": "usernames"
+          },
+          "accept": "a plugin cannot read streamer mode (needs-host-API: streamer mode state), so the cut is a switch of its own that defaults off"
+        },
+        "ignoreFonts": {
+          "note": "impossible: one plain name per person. needs-host-API: styled name parts"
+        },
+        "ignoreEffects": {
+          "note": "impossible: see ignoreFonts"
+        },
+        "animateEffects": {
+          "note": "impossible: see ignoreFonts"
+        },
+        "alwaysAnimateEffects": {
+          "note": "impossible: see ignoreFonts"
+        },
+        "gradientGlow": {
+          "note": "impossible: see ignoreFonts"
+        },
+        "nameSeparator": {
+          "note": "mapped: separator (a list) + separator_text (my own)"
+        },
+        "friendNameOnlyInDirectMessages": "friend_only_dms",
+        "customNameOnlyInDirectMessages": "custom_only_dms",
+        "includedNames": {
+          "note": "mapped: format (ready-made lists) + template (my own, Equicord's placeholders)"
+        },
+        "customNameColor": {
+          "note": "impossible: Yapfast draws the one name in its own colour. needs-host-API: name colour per part"
+        },
+        "friendNameColor": {
+          "note": "impossible: see customNameColor"
+        },
+        "nicknameColor": {
+          "note": "impossible: see customNameColor"
+        },
+        "displayNameColor": {
+          "note": "impossible: see customNameColor"
+        },
+        "usernameColor": {
+          "note": "impossible: see customNameColor"
+        }
+      }
+    }
+  }
+}

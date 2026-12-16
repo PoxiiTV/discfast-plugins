@@ -1,0 +1,51 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.start-up-page",
+  "name": "Start Up Page",
+  "version": "1.1.0",
+  "description": "Choose which page Yapfast opens to when it starts: Home, a direct message or group, a server or a channel. A port of BetterDiscord's StartUpPage.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/start-up-page",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "e9963b0538ff478ca6d70464a301987884d5cf52c0e7bf2baefaea39b861cea6",
+  "category": "Utility",
+  "tags": [
+    "startup",
+    "navigation",
+    "channels"
+  ],
+  "ported_from": [
+    {
+      "mod": "BetterDiscord",
+      "name": "StartUpPage",
+      "url": "https://github.com/DevEvil99/StartUpPage-BetterDiscord-Plugin/blob/36b79bce055fd3d60f81af1346a18b63a4809c10/StartUpPage.plugin.js"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/start-up-page",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.start-up-page.webp",
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "startup.open"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "BetterDiscord": [
+        "StartUpPage"
+      ]
+    },
+    "settings": {
+      "BetterDiscord": {
+        "startupPage": "startup_page",
+        "settingsPage": "settings_page"
+      }
+    }
+  }
+}

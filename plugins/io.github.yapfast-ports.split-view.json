@@ -1,0 +1,48 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.split-view",
+  "name": "Split View",
+  "version": "1.1.1",
+  "description": "Opens a channel, thread or DM beside the open one, with its own messages, composer and width: from its menu, with Ctrl+click or a middle click on its row, by dragging its row onto the conversation's right half, or from a message notification's Open in split view. Ctrl+clicking the open room moves it to the split and the conversation goes back to the room before it. The split's head swaps sides, Ctrl+Tab moves typing between the two sides and Ctrl+W closes it while it shows, a dot marks it when someone writes there while you type elsewhere, and it stays beside other rooms, the friends list and a call, and comes back on the next start. A port of Yapfast's own Split view (not a Vencord plugin). Similar: Sidebar Chat.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/split-view",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "bda98b6a83f64d1f8207b1f6e22ce6de16b582db384c8c1d91a642df60484574",
+  "category": "Chat",
+  "tags": [
+    "layout",
+    "navigation",
+    "sidebar"
+  ],
+  "ported_from": [
+    {
+      "mod": "Yapfast",
+      "name": "Split view (Yapfast)",
+      "url": "https://github.com/yapfast/yapfast/pull/344"
+    },
+    {
+      "mod": "Yapfast",
+      "name": "Drag rows into split view (Yapfast)",
+      "url": "https://github.com/yapfast/yapfast/pull/348"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/split-view",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.split-view.webp",
+  "permissions": {
+    "capabilities": [
+      "storage",
+      "servers.read",
+      "messages.read",
+      "channels.decorate",
+      "keybinds",
+      "startup.open",
+      "notifications.intercept"
+    ],
+    "network": []
+  }
+}

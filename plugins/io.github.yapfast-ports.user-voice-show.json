@@ -1,0 +1,100 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.user-voice-show",
+  "name": "User Voice Show",
+  "version": "1.0.0",
+  "description": "Shows an indicator when someone is in a voice channel or a call: beside their name in the member list and in chat, and a section on their profile with the channel, the server and who else is there. The icon follows muted, deafened, camera and streaming, and turns green when they are in your channel. It can also say how long they have been there (counted from when the plugin saw them arrive: Discord sends no join time). Servers and channels can be left out or picked. Yapfast already shows where someone is in voice on the DM list, the friends list, Active Now and the server list, so this draws nothing there and adds only the member list, messages and profile. A port of Vencord's and Equicord's UserVoiceShow and BetterDiscord's VoiceActivity.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/user-voice-show",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "946741fc71c05e62de3dc78ede83f335a9eb4cce489a6016ec9760a9be191757",
+  "category": "Voice",
+  "tags": [
+    "voice",
+    "member list",
+    "profile",
+    "time"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "UserVoiceShow",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/userVoiceShow"
+    },
+    {
+      "mod": "Equicord",
+      "name": "UserVoiceShow",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/userVoiceShow"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "VoiceActivity",
+      "url": "https://betterdiscord.app/plugin/VoiceActivity"
+    },
+    {
+      "mod": "Yapfast",
+      "name": "Time in voice (Yapfast)",
+      "url": "https://github.com/yapfast/yapfast/pull/324"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/user-voice-show",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.user-voice-show.webp",
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "voice.read",
+      "people.read",
+      "messages.read",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "showInUserProfileModal": "profile",
+        "showInMemberList": "members",
+        "showInMessages": "messages"
+      },
+      "Equicord": "Vencord",
+      "BetterDiscord": {
+        "settings.showMemberListIcons": "members",
+        "settings.currentChannelColor": "current_channel_colour",
+        "settings.showStatusIcons": "status_icons",
+        "settings.currentUserIcon": "own",
+        "showDMListIcons": {
+          "note": "built in: Yapfast marks a DM's row with the voice channel its person is in"
+        },
+        "showPeopleListIcons": {
+          "note": "built in: Yapfast marks the friends list the same way"
+        },
+        "ignoreEnabled": "ignore_menus",
+        "showMemberListIcons": {
+          "to": "members",
+          "accept": "VoiceActivity's defaults live in code; on, as Vencord's"
+        },
+        "currentChannelColor": {
+          "to": "current_channel_colour",
+          "accept": "code-built default (true at VoiceActivity.plugin.js:490)"
+        },
+        "showStatusIcons": {
+          "to": "status_icons",
+          "accept": "code-built default"
+        },
+        "showSelf": {
+          "to": "own",
+          "accept": "code-built default"
+        },
+        "currentUserIcon": {
+          "to": "own",
+          "accept": "on here as Vencord shows your own voice state too"
+        }
+      }
+    }
+  }
+}

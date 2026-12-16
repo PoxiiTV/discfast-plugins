@@ -1,0 +1,49 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.content-warning",
+  "name": "Content Warning",
+  "version": "1.0.0",
+  "description": "Allows you to specify certain trigger words that will be covered by default. Clicking on the covered content will reveal it. Words can be plain words or regular expressions, whole words or inside them, with or without matching case. It can cover the whole message instead, cover its pictures too, and say under the text that something was covered. Works everywhere except the servers and channels you pick, or only in those. A port of Equicord's ContentWarning. Similar: Block Keywords (hides the message instead of covering the words).",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/content-warning",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "e4d0a0870ddc5d4a8251a38c9ade7b1ab1321e85177c7688262b7ddbdf42da37",
+  "category": "Safety",
+  "tags": [
+    "messages",
+    "filter",
+    "spoilers"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ContentWarning",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/contentWarning"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/content-warning",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.content-warning.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "messages.filter",
+      "storage",
+      "servers.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "onClick": {
+          "note": "mapped: the cover always lifts on a click (Yapfast's spoiler cover has no hover reveal)"
+        }
+      }
+    }
+  }
+}

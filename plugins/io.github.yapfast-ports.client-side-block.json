@@ -1,0 +1,58 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.client-side-block",
+  "name": "Client Side Block",
+  "version": "1.0.0",
+  "description": "Hide everything chosen people write, only on your side, without blocking them on Discord: add them by id or from their menu, and pick which servers it applies to. A port of Equicord's ClientSideBlock.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/client-side-block",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "a350f73b0f0a65a75045e6ceddb6fd8c75adc377b89fbadce588d7bbd7aecff4",
+  "category": "Chat",
+  "tags": [
+    "blocking",
+    "messages"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ClientSideBlock",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/clientSideBlock"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/client-side-block",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.client-side-block.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.filter",
+      "storage",
+      "servers.read",
+      "people.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "usersToBlock": "users",
+        "hideVc": {
+          "note": "impossible: the sidebar's voice lists are Yapfast's. needs-host-API: hide voice channel row"
+        },
+        "hideBlockedMessages": {
+          "note": "built in: Yapfast hides messages from people you blocked on Discord (Settings > Discord)"
+        },
+        "hideEmptyRoles": {
+          "note": "impossible: the member list's role headers are Yapfast's. needs-host-API: hide member list header"
+        },
+        "blockedReplyDisplay": {
+          "note": "impossible: the reply preview is Yapfast's. needs-host-API: reply preview decoration"
+        }
+      }
+    }
+  }
+}

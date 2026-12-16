@@ -1,0 +1,83 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.show-roles-in-chat",
+  "name": "Show Roles In Chat",
+  "version": "1.0.0",
+  "description": "Shows a person's highest role beside their name in chat and in the member list, with the role's colour. Choose the highest role, the highest with a colour or their top three, hide roles (or show only some) per server from a list of the server's roles or the role's own menu, and add the server owner and user IDs. A port of Equicord's ShowRolesInChat and BetterDiscord's TopRoleEverywhere.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/show-roles-in-chat",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "50118e8618d6beb677d6235d2e6ccd76fa6a6eba3c9bc1bbf3ece7f34b8c0cc2",
+  "category": "Appearance",
+  "tags": [
+    "roles",
+    "names"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ShowRolesInChat",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/showRolesInChat"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "TopRoleEverywhere",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/tree/master/Plugins/TopRoleEverywhere"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/show-roles-in-chat",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.show-roles-in-chat.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "servers.read",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "showBots": "bots",
+        "useRoleColor": "dot"
+      },
+      "BetterDiscord": {
+        "general.disableForBots": {
+          "to": "bots",
+          "how": "not"
+        },
+        "general.showOwnerRole": "owner",
+        "places.chat": "chat",
+        "places.memberList": "member_list",
+        "general.includeColorless": {
+          "to": "which",
+          "accept": "the on/off became top, top coloured or all roles"
+        },
+        "general.useOtherStyle": {
+          "note": "mapped: tone (badge style)"
+        },
+        "general.useBlackFont": {
+          "note": "impossible: a badge has a tone, not a text colour. needs-host-API: badge text colour"
+        },
+        "general.addUserId": {
+          "note": "mapped: user_id (off, after, before)"
+        },
+        "general.userIdFirst": {
+          "note": "mapped: user_id = before"
+        },
+        "places.voiceList": {
+          "note": "impossible: the voice list has no plugin badges. needs-host-API: voice list badges"
+        },
+        "general.showAllRoles": {
+          "to": "which",
+          "accept": "the on/off became top, top coloured or all roles"
+        }
+      }
+    }
+  }
+}

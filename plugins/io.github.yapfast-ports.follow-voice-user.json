@@ -1,0 +1,53 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.follow-voice-user",
+  "name": "Follow Voice User",
+  "version": "1.0.0",
+  "description": "Follow a friend in voice chat: pick Follow User on a friend, and when they move into another call a bar offers to follow them there, and leaving when they leave is an option. A port of Equicord's FollowVoiceUser.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/follow-voice-user",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "1f6968f50b576862f20ab1f5564040fbebf6845bfed5e8739b0126104e2ea434",
+  "category": "Voice",
+  "tags": [
+    "voice",
+    "friends",
+    "menus"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "FollowVoiceUser",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/followVoiceUser"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/follow-voice-user",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.follow-voice-user.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "servers.read",
+      "voice.read",
+      "voice.control"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "FollowVoiceUser"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "onlyWhenInVoice": "only_when_in_voice",
+        "leaveWhenUserLeaves": "leave_when_user_leaves"
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.irc-colors",
+  "name": "IRC Colors",
+  "version": "1.0.0",
+  "description": "Gives every person their own name colour, worked out from their ID, as in IRC clients: in messages, mentions, the member list and the voice list. Choose how light and vivid the colours are, shuffle them with a seed, and keep people's role colours if you like. A port of Vencord's IrcColors.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/irc-colors",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "d417a1252d4eeaf8cb1e2ac2e18e443e0f4db973364687de35b78614c686dc59",
+  "category": "Appearance",
+  "tags": [
+    "colours",
+    "names"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "IrcColors",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/ircColors"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/irc-colors",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.irc-colors.webp",
+  "permissions": {
+    "capabilities": [
+      "people.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "lightness": "lightness",
+        "saturation": "saturation",
+        "seed": "seed",
+        "applyColorOnlyToUsersWithoutColor": "only_uncoloured",
+        "applyColorOnlyInDms": "only_dms",
+        "memberListColors": {
+          "note": "mapped: the identity colour applies in the member list as everywhere else (Yapfast's identity has no per-place choice)"
+        }
+      },
+      "Equicord": "Vencord"
+    }
+  }
+}

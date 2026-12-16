@@ -1,0 +1,51 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.who-reacted",
+  "name": "Who Reacted",
+  "version": "1.0.0",
+  "description": "Shows the avatars of the people who reacted on each reaction of a message, after its count: up to five avatars (hover for names) and how many more, or the same in a card under the message. Yapfast already names the first three on a reaction's hover and lists everyone in View Reactions; this adds the avatars. Choose how many avatars, how many reactions a message may have, and whether blocked people show. A port of Vencord's WhoReacted.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/who-reacted",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "95fb68fee0d9a775bf16ce39be76fb0be236e50dadea8ac2f451747d9e56ba90",
+  "category": "Chat",
+  "tags": [
+    "reactions",
+    "chat",
+    "avatars"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "WhoReacted",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/whoReacted"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/who-reacted",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.who-reacted.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "people.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "WhoReacted"
+      ]
+    },
+    "settings": {
+      "Vencord": {
+        "clickableAvatars": "clickable_avatars"
+      },
+      "Equicord": "Vencord"
+    }
+  }
+}

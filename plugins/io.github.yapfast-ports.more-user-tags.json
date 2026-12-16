@@ -1,0 +1,135 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.more-user-tags",
+  "name": "More User Tags",
+  "version": "1.0.1",
+  "description": "Small tags beside names in chat and the member list: Owner (in chat; the member list already has Yapfast's crown), Admin, Staff, Mod, VC Mod and Chat Mod from the server's own permissions, a tag of your choosing for any role, and tags for people you pick. Yapfast already tags bots (APP), so there's no bot tag. Words and colours are yours. A port of Equicord's MoreUserTags and BetterDiscord's StaffTag.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/more-user-tags",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "0b72a61a71896e469b5d56be406810910e6d97d07625ae19b99dc159ef35bff6",
+  "category": "Appearance",
+  "tags": [
+    "member list",
+    "roles"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "MoreUserTags",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/moreUserTags"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "StaffTag",
+      "url": "https://betterdiscord.app/plugin/StaffTag"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/more-user-tags",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.more-user-tags.webp",
+  "permissions": {
+    "capabilities": [
+      "storage",
+      "servers.read",
+      "people.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "dontShowForBots": "dont_show_for_bots",
+        "dontShowBotTag": {
+          "note": "built in: Yapfast marks bots with its own APP tag, and this port draws no Bot tag; dont_show_for_bots keeps the extra tags off bots"
+        },
+        "showWebhookTagFully": {
+          "note": "impossible: no Webhook tag hook (Yapfast's APP tag). needs-host-API: tag text override"
+        },
+        "noAppsAllowed": {
+          "note": "impossible: Yapfast's APP tag text cannot be changed. needs-host-API: tag text override"
+        }
+      },
+      "BetterDiscord": {
+        "general.ignoreBots": "dont_show_for_bots",
+        "general.ignoreMyself": "ignore_myself",
+        "general.useCrown": {
+          "note": "impossible: a plugin's tag has a tone and text, no icon. needs-host-API: member badge icon"
+        },
+        "general.useRoleColor": {
+          "note": "impossible: a plugin's tag has a tone, not a colour from the role. needs-host-API: role colour on member badge"
+        },
+        "general.useBlackFont": {
+          "note": "impossible: see general.useRoleColor"
+        },
+        "tagTypes.groupOwners": {
+          "note": "impossible: group DM owner is not given. needs-host-API: group owner on rooms"
+        },
+        "tagTypes.threadCreators": {
+          "note": "impossible: threads are not given to plugins. needs-host-API: thread owner"
+        },
+        "tagTypes.forumCreators": {
+          "note": "impossible: see tagTypes.threadCreators"
+        },
+        "tagTypes.admins": {
+          "note": "mapped: the Admin tag section (admin, admin_messages, admin_members)"
+        },
+        "tagTypes.managementG": {
+          "note": "mapped: the Staff tag (server management permissions)"
+        },
+        "tagTypes.managementC": {
+          "note": "mapped: the Mod tag (channel/message management)"
+        },
+        "tagTypes.managementT": {
+          "note": "impossible: thread permissions are not given. needs-host-API: per-permission flags"
+        },
+        "tagTypes.managementE": {
+          "note": "impossible: event permissions are not given. needs-host-API: per-permission flags"
+        },
+        "tagTypes.managementR": {
+          "note": "mapped: the Staff tag"
+        },
+        "tagTypes.managementU": {
+          "note": "mapped: the Mod tag (kick/ban)"
+        },
+        "tagTypes.managementV": {
+          "note": "mapped: the VC Mod tag"
+        },
+        "tagTypes.managementM": {
+          "note": "mapped: the Chat Mod tag"
+        },
+        "tagPlaces.voiceList": {
+          "note": "impossible: no tag slot in the voice list. needs-host-API: voice list badges"
+        },
+        "tagPlaces.userPopout": {
+          "note": "impossible: Yapfast draws no plugin tags on profiles. needs-host-API: profile badges"
+        },
+        "tagPlaces.userProfile": {
+          "note": "impossible: see tagPlaces.userPopout"
+        },
+        "customTitles.groupOwner": {
+          "note": "impossible: see tagTypes.groupOwners"
+        },
+        "customTitles.forumCreator": {
+          "note": "impossible: see tagTypes.forumCreators"
+        },
+        "customTitles.threadCreator": {
+          "note": "impossible: see tagTypes.threadCreators"
+        },
+        "customTitles.management": {
+          "note": "mapped: the Staff, Mod, VC Mod and Chat Mod tag texts"
+        },
+        "customTitles.owner": {
+          "note": "mapped: owner"
+        },
+        "customTitles.admin": {
+          "note": "mapped: admin"
+        }
+      }
+    }
+  }
+}

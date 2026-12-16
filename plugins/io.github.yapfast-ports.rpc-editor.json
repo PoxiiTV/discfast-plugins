@@ -1,0 +1,50 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.rpc-editor",
+  "name": "RPCEditor",
+  "version": "1.0.0",
+  "description": "Edit what Yapfast publishes for a game or app you are running: change its activity type (playing, streaming, listening, watching, competing), name, details, state, images and timestamps, or hide it, by rules per application. Hiding a game Yapfast detects partly repeats Settings > Games > Never show as a game; what this adds is hiding by rule, matching by name or ID, and covering apps that are not detected games. Use :name:, :details:, :state:, :large_text:, :large_image:, :small_text: and :small_image: to reuse the original text, and null to clear a line. You are responsible for what you publish as your presence: there is no cap on what you can edit, and Discord's rules still apply to it. A port of Equicord's RPCEditor.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/rpc-editor",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "f457a8f2788b1e0bc3bc0d898177537c383ad233bd87799a68296db216346d0d",
+  "category": "Profile",
+  "tags": [
+    "activity",
+    "presence"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "RPCEditor",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/rpcEditor"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "PresenceForge",
+      "url": "https://raw.githubusercontent.com/zrodevkaan/BDPlugins/2212d26fbc1eb36ecb83f94d6da65b7d7d1232bc/Plugins/PresenceForge/PresenceForge.plugin.js"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/rpc-editor",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.rpc-editor.webp",
+  "permissions": {
+    "capabilities": [
+      "presence.write",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "RPCEditor"
+      ]
+    },
+    "settings": {}
+  }
+}

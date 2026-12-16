@@ -1,0 +1,37 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.text-replace",
+  "name": "Text Replace",
+  "version": "1.0.0",
+  "description": "Find-and-replace rules on what you send: plain words or regular expressions, case and whole-word switches, rules that apply only when a message says something, and code and links left alone. A port of Vencord's TextReplace.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/text-replace",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "1e6a023bbf9b0307f8f39ff6eae4e04c2745762722ad9de2abc6b7a7058c6326",
+  "category": "Chat",
+  "tags": [
+    "composer",
+    "automation"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "TextReplace",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/textReplace"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/text-replace",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.text-replace.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "files.save"
+    ],
+    "network": []
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.better-folders",
+  "name": "Better Folders",
+  "version": "1.0.0",
+  "description": "Shows the servers of an open folder in a column of their own beside the server rail, with the folder's icon over them and the rail's own unread dots and mention counts, and adds the folder tweaks: close the other folders when one opens, open a server's folder as you switch to it, close it as you pick a server, close them all when you leave for a server outside any or go home, and a badge with how many servers a folder holds. A port of BetterFolders (Vencord, Equicord) and ServerFolders (BetterDiscord).",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/better-folders",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "a24d52a67bd0efddea27c69443e30ff32ddd7095448b63f605f69283b9c253c6",
+  "category": "Appearance",
+  "tags": [
+    "servers",
+    "folders",
+    "organisation"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "BetterFolders",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/betterFolders"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "BetterFolders",
+      "url": "https://github.com/Zerthox/BetterDiscord-Plugins/blob/7c5f6e4ad7cada88974885daf2bfaedae2658a73/dist/bd/BetterFolders.plugin.js"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "ServerFolders",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/blob/6ed9174ed6d6e8d4938f0c927663c2156c0d11c8/Plugins/ServerFolders/ServerFolders.plugin.js"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/better-folders",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.better-folders.webp",
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "ui.modify"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "BetterFolders"
+      ],
+      "BetterDiscord": [
+        "BetterFolders",
+        "ServerFolders"
+      ]
+    },
+    "settings": {
+      "Vencord": {
+        "sidebar": "sidebar",
+        "closeAllFolders": "close_all_folders",
+        "closeAllHomeButton": "close_all_home_button",
+        "closeOthers": "close_others",
+        "closeServerFolder": "close_server_folder",
+        "forceOpen": "force_open",
+        "showFolderIcon": {
+          "to": "show_folder_icon",
+          "accept": "the same three choices, shorter labels"
+        },
+        "sidebarAnim": {
+          "note": "Yapfast's motion is the theme's"
+        },
+        "keepIcons": {
+          "note": "the rail's closed folder always shows its servers' icons"
+        }
+      },
+      "BetterDiscord": {
+        "general.closeOtherFolders": "close_others",
+        "general.closeTheFolder": "close_server_folder",
+        "general.forceOpenFolder": "force_open",
+        "general.showCountBadge": "show_count_badge",
+        "general.extraColumn": "sidebar",
+        "general.addSeparators": "add_separators",
+        "general.addFolderIcon": {
+          "to": "show_folder_icon",
+          "accept": "on = always"
+        },
+        "general.addFolderBackground": {
+          "note": "the column's folder strip"
+        }
+      }
+    }
+  }
+}

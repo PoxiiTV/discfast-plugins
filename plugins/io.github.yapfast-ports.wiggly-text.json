@@ -1,0 +1,47 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.wiggly-text",
+  "name": "Wiggly Text",
+  "version": "1.1.0",
+  "description": "A markdown of its own that makes words wiggle: write <~text~>, ^~text~^ or )~text~( and the words between bob, or run through the rainbow, with the delimiters taken off the screen, for everyone who has this plugin on. Pick a style for each, add a pair of your own, and /wiggle writes one into the composer. Nothing you send changes: people without the plugin see the delimiters as typed. A port of Equicord's WigglyText.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/wiggly-text",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "ebe32481948dba36b5cdfb926eb276f057418b2b0d4877720408f4e045afdc32",
+  "category": "Fun",
+  "tags": [
+    "messages",
+    "markdown",
+    "animation"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "WigglyText",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/wigglyText"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/wiggly-text",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.wiggly-text.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "messages.filter"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "intensity": {
+          "note": "impossible: Yapfast draws the motion. needs-host-API: decoration animation amplitude"
+        }
+      }
+    }
+  }
+}

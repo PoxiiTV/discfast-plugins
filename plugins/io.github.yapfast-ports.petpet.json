@@ -1,0 +1,60 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.petpet",
+  "name": "PetPet",
+  "version": "1.1.0",
+  "description": "Pet anyone: /petpet makes the head-pat GIF from a person's avatar, a picture link or the last picture in the chat, and sends it. Pick the size, speed, squish, shape and background, or right-click a picture or a person. Heads up: it fetches links you give it from any website, reads messages to find the picture, and sends the GIF itself when it is done, which can be more than five seconds after you ask. A port of Vencord's petpet and Equicord's PetPet.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/petpet",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "a7485dc0e3288d2964a6223b6c19cfdcaba725e55523492b79ac9ad0d5ffad46",
+  "category": "Fun",
+  "tags": [
+    "gif",
+    "commands",
+    "avatar"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "petpet",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/petpet"
+    },
+    {
+      "mod": "Equicord",
+      "name": "PetPet",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/petpet"
+    },
+    {
+      "mod": "VenPlugs/petpet, a powercord plugin",
+      "name": "petpet frames (pet0.gif to pet9.gif)",
+      "url": "https://github.com/VenPlugs/petpet"
+    },
+    {
+      "mod": "Benisland's petpet",
+      "name": "the petpet generator the frames come from",
+      "url": "https://benisland.neocities.org/petpet/"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/petpet",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.petpet.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.send",
+      "messages.send.background",
+      "messages.attach",
+      "messages.read",
+      "media.read",
+      "people.read",
+      "servers.read",
+      "files.save",
+      "net.any"
+    ],
+    "network": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.read-all-notifications-button",
+  "name": "Read All Notifications Button",
+  "version": "1.0.0",
+  "description": "Mark every server (and, if you like, your direct messages) read with one button at the foot of the server rail or /read-all. A port of Vencord's ReadAllNotificationsButton with BetterDiscord's options.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/read-all-notifications-button",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "41451928f28e893ad8406da6a4cacf18a26cb873fafabfee135020f18205dbce",
+  "category": "Notifications",
+  "tags": [
+    "notifications",
+    "shortcuts"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ReadAllNotificationsButton",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/readAllNotificationsButton"
+    },
+    {
+      "mod": "Equicord",
+      "name": "ReadAllNotificationsButton",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/readAllNotificationsButton"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "ReadAllNotificationsButton",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/tree/master/Plugins/ReadAllNotificationsButton"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/read-all-notifications-button",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.read-all-notifications-button.webp",
+  "permissions": {
+    "capabilities": [
+      "notifications.manage",
+      "servers.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "BetterDiscord": {
+        "settings.batch.guilds": "servers",
+        "settings.batch.muted": "muted",
+        "settings.batch.dms": "dms",
+        "settings.general.confirmClear": "confirm",
+        "general.addClearButton": {
+          "note": "impossible: the inbox takes no plugin button. needs-host-API: inbox slot"
+        },
+        "batch.muted": {
+          "to": "muted",
+          "accept": "on, as Vencord's button marks every server including muted ones"
+        }
+      },
+      "Equicord": {
+        "compact": {
+          "note": "impossible: the button is Yapfast's own rail button. needs-host-API: rail button style"
+        }
+      }
+    }
+  }
+}

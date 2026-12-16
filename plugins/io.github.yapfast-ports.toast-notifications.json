@@ -1,0 +1,60 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.toast-notifications",
+  "name": "Toast Notifications",
+  "version": "1.0.1",
+  "description": "Show a pop-up toast in Yapfast for messages in your DMs, in channels you list, from friends in servers and that mention you: the server and channel over the message, and a click opens it. Yapfast already sends a desktop notification for DMs and mentions while you're away, so this adds only the in-app toast. A port of Equicord's ToastNotifications. Similar: Message Notifier, Ping Notifications.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/toast-notifications",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "9a7a9d91178c39290d76fcd42ce85c957a2a59c48e1763428e03beee74575eba",
+  "category": "Notifications",
+  "tags": [
+    "notifications",
+    "toast"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ToastNotifications",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/toastNotifications"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/toast-notifications",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.toast-notifications.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "servers.read",
+      "people.read",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "position": {
+          "note": "built in: Yapfast's own toast setting places every toast"
+        },
+        "timeout": {
+          "note": "dropped: the toast is Yapfast's slot toast with its own time; leftover: move to ui.toast timeout_ms"
+        },
+        "opacity": {
+          "note": "built in: toasts take the theme's look"
+        },
+        "disableInStreamerMode": {
+          "note": "impossible: a plugin can't read streamer mode. needs-host-API: streamer mode state"
+        },
+        "respectDoNotDisturb": {
+          "note": "impossible: a plugin can't read your own status. needs-host-API: account.me status"
+        }
+      }
+    }
+  }
+}

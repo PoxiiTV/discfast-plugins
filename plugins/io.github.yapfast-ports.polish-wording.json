@@ -1,0 +1,44 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.polish-wording",
+  "name": "Polish Wording",
+  "version": "1.0.0",
+  "description": "Tidies your messages as you send them: puts the apostrophes back in dont and youre, optionally expands contractions, capitalises sentences, and adds full stops. Code, links and the words you list are left alone. Heads up: it changes what you send, and the full-stop switch can annoy people. A port of Equicord's PolishWording.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/polish-wording",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "99278afa01899142eb580607c2aeb8e59466590a1694162766d0d57447ba7da0",
+  "category": "Chat",
+  "tags": [
+    "messages",
+    "writing"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "PolishWording",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/polishWording"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/polish-wording",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.polish-wording.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.intercept"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "fixCapitalization": "capitals",
+        "fixPunctuation": "punctuate"
+      }
+    }
+  }
+}

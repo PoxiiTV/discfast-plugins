@@ -1,0 +1,53 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.message-link-tooltip",
+  "name": "Message Link Tooltip",
+  "version": "1.0.0",
+  "description": "Rest the pointer on a link to a Discord message and a line shows what that message says: who wrote it, where, when and its files, if you like. A linked message from a conversation that isn't open is read from Discord, as Discord's own client reads it. A port of Equicord's MessageLinkTooltip. Similar: Message Link Embeds.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/yapfast/plugins",
+  "path": "packages/message-link-tooltip",
+  "rev": "a20ef2610cdb561026734e65e78d06c82b605c68",
+  "sha256": "a443003bbe6651bc2f5eb1ec2a8dea8903ff8177c8527ab79b43129f5ce8ef96",
+  "category": "Chat",
+  "tags": [
+    "links",
+    "messages",
+    "preview"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "MessageLinkTooltip",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/messageLinkTooltip"
+    }
+  ],
+  "source": "https://github.com/yapfast/plugins#path=packages/message-link-tooltip",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.message-link-tooltip.webp",
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "servers.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "onReply": {
+          "note": "impossible: the reply preview is Yapfast's and takes no tooltip. needs-host-API: reply preview tooltip"
+        },
+        "onForward": {
+          "note": "impossible: needs-host-API: forwarded message tooltip"
+        },
+        "display": {
+          "note": "impossible: a link's tooltip is the one shape a plugin gets. needs-host-API: link hover card"
+        }
+      }
+    }
+  }
+}
