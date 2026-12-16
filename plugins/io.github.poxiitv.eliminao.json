@@ -17,7 +17,7 @@
     "privacidad",
     "temporal"
   ],
-  "source": "https://github.com/PoxiiTV/discfast-plugins/tree/7fa097fefc4d5c1faed7a7802e26c0c971460dbb/packages/eliminao",
+  "source": "https://github.com/PoxiiTV/discfast-plugins#path=packages/eliminao",
   "license": "GPL-3.0-or-later",
   "changes": "Primera versión para DiscFast, portada de Eliminao 1.0.1 para Vencord.",
   "icon": "icons/io.github.poxiitv.eliminao.webp",
